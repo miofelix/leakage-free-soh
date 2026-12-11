@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Reference of the test cells: SRIC-GBR (training-cell scaling, MAPE in \%) with the three causal rules declared before the selection (the fixed-split test result of the mean of the first ten recorded cycles was then known) and with the earlier construction, whose reference used the rows kept by the 3$\sigma$ filter over the cell's whole recorded life. The rule was selected by the dev criterion $S$ (lowest of the causal rules in bold); the test results of every rule are reported.}
+\label{tab:ref_rule}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccc}
+\toprule
+ & Dev & Fixed split & Single-prot. & Battery-level CV & Cross-protocol \\
+\midrule
+Reference rule & $S$ & MAPE & MAPE & MAPE & MAPE \\
+\midrule
+Running 3$\sigma$ filter (selected) & \textbf{1.63} & 0.65 & 0.60 & 0.74 & 2.09 \\
+First 10 recorded cycles & 1.69 & 0.71 & 0.65 & 0.82 & 2.09 \\
+Median of the first 10 recorded cycles & 1.69 & 0.69 & 0.63 & 0.83 & 2.09 \\
+\midrule
+Whole-life 3$\sigma$ filter (not causal) & 1.63 & 0.61 & 0.53 & 0.74 & 2.09 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

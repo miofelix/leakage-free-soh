@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\caption{Voltage bins used by SRIC-GBR (leakage-free evaluation): the model's reliance on the bins, measured as the increase of the test MAPE (percentage points) when the bins of one channel in one sub-window are permuted jointly across the test rows (5 repeats), mean over the settings (XJTU: 12 CV folds and 15 protocol pairs; TJU: 12 CV folds). $Q$: charge accumulated from 3.80\,V, so that its last sub-window holds the window charge; $\Delta$: difference to the causal early-life reference. MAPE of a setting: the unpermuted test MAPE, mean over its folds or pairs of the row-weighted MAPE (the article's battery-level CV results weight the cells equally). Largest value per setting in bold.}
+\label{tab:subwindow}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llcccc}
+\toprule
+Setting (MAPE) & Channel & 3.80--3.90\,V & 3.90--4.00\,V & 4.00--4.10\,V & 4.10--4.20\,V \\
+\midrule
+XJTU CV (0.76\%) & $Q$ & 0.13 & 0.01 & 0.00 & 0.00 \\
+ & d$Q$/d$V$ & 0.04 & \textbf{0.26} & 0.02 & 0.04 \\
+ & $\Delta Q$ & 0.14 & 0.00 & 0.00 & 0.00 \\
+ & $\Delta$d$Q$/d$V$ & 0.12 & 0.06 & 0.03 & 0.01 \\
+\addlinespace
+XJTU pairs (2.09\%) & $Q$ & 0.05 & 0.00 & $-$0.01 & 0.00 \\
+ & d$Q$/d$V$ & $-$0.02 & \textbf{0.13} & $-$0.01 & 0.00 \\
+ & $\Delta Q$ & 0.04 & 0.00 & 0.00 & 0.00 \\
+ & $\Delta$d$Q$/d$V$ & 0.02 & 0.08 & 0.02 & 0.01 \\
+\addlinespace
+TJU CV (0.56\%) & $Q$ & 0.21 & 0.08 & 0.05 & \textbf{2.03} \\
+ & d$Q$/d$V$ & 0.05 & 0.15 & 0.03 & 0.10 \\
+ & $\Delta Q$ & 0.07 & 0.00 & 0.09 & 1.36 \\
+ & $\Delta$d$Q$/d$V$ & 0.01 & 0.01 & 0.05 & 0.03 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

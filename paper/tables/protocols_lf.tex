@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Battery-level cross-validation on XJTU under the leakage-free evaluation: MAPE (\%) per cycling protocol, mean over its cells (networks: mean over the seeds of the single-run MAPE; SRIC-PINN (reduced): seed ensemble).}
+\label{tab:protocols_lf}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccc}
+\toprule
+Model & 2C & 3C & R2.5 & R3 & RW & Sat. \\
+\midrule
+MLP & 0.92 & 1.07 & 0.98 & 0.96 & 1.06 & 1.17 \\
+CNN & 0.79 & 1.12 & 0.98 & 0.95 & 1.09 & 1.20 \\
+LSTM & 0.93 & 1.20 & 0.99 & 1.06 & 1.00 & 1.29 \\
+Transformer & 0.76 & 1.07 & 0.93 & 1.04 & 0.84 & 1.23 \\
+PINN4SOH & 1.24 & 1.19 & 1.16 & 1.02 & 1.23 & 1.33 \\
+PI-MTL & 1.20 & 1.21 & 1.16 & 1.04 & 1.31 & 1.27 \\
+GBR (16 statistics + $t$) & 0.80 & 0.99 & 0.91 & 0.94 & 0.89 & 1.22 \\
+SRIC-PINN (reduced) & 0.54 & \textbf{0.67} & 0.77 & \textbf{0.57} & \textbf{0.74} & \textbf{0.85} \\
+SRIC-GBR (proposed) & \textbf{0.53} & 0.79 & \textbf{0.76} & 0.61 & 0.77 & 0.96 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

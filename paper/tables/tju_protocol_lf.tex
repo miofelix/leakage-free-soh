@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{SRIC-GBR on the TJU cells under the original protocol of the external validation, committed before its first test evaluation, and as reported in the article (MAPE in \%; both rows use the scaling with the statistics of the training cells). $^a$Original protocol, whole-record test reference: the reference of a test row is the mean of the cell's rows kept by the three-sigma filter over its whole record up to that row until ten have accumulated, and of the first ten thereafter; the look-ahead lies in the filter, which uses the later records. $^b$Causal test reference of Section~\ref{sec:sric}, selected on the XJTU dev cells. Networks and training cells are the same in both. Fixed split and CV per batch (CV: mean over the batch's cells); All: mean over the 130 cells, $\Delta$ per cell (cells won of 130); transfer: mean over the 11 held-out conditions, $\Delta$ to PI-MTL with its re-selected learning rate and at its XJTU learning rate (its MAPE there in parentheses; settings won of 11); settings and SEs as in Table~\ref{tab:tju_lf} of the article.}
+\label{tab:tju_protocol_lf}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccccccccc}
+\toprule
+ & \multicolumn{3}{c}{Fixed split} & \multicolumn{5}{c}{Battery-level CV} & \multicolumn{3}{c}{Transfer} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-9}\cmidrule(lr){10-12}
+ & NCA & NCM & NCM+NCA & NCA & NCM & NCM+NCA & All & $\Delta$ vs PI-MTL & MAPE & $\Delta$, re-selected & $\Delta$, XJTU rate \\
+\midrule
+PI-MTL & 0.60 & 0.50 & 1.32 & 0.79 & 0.53 & 0.76 & 0.68 & reference & 3.58 & reference & reference (2.91) \\
+SRIC-GBR, original$^a$ & 0.46 & 0.30 & 1.16 & 0.54 & 0.35 & 0.69 & 0.47 & $-0.21\pm0.04$ (90) & 1.56 & $-2.03\pm0.84$ (10) & $-1.35\pm0.40$ (10) \\
+SRIC-GBR, as reported$^b$ & 0.47 & 0.30 & 1.10 & 0.59 & 0.37 & 0.83 & 0.51 & $-0.17\pm0.04$ (79) & 1.63 & $-1.95\pm0.84$ (9) & $-1.28\pm0.40$ (9) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

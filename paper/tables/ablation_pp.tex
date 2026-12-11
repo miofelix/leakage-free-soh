@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering
+\caption{Inputs and learners on XJTU under the per-battery scaling of the PINN4SOH loader (used in our PI-MTL reproduction): battery-level CV MAPE (\%, mean over the 55 cells) and cross-protocol MAPE (\%). $\Delta$: paired difference to the proposed estimator, variant minus proposed (positive: the variant is less accurate; per cell $\pm$ bootstrap SE, or per pair $\pm$ jackknife SE, as in Table~\SIref{tab:main_pp}); won: cells (of 55) or pairs (of 15) in which the variant is more accurate than the proposed estimator. Networks: SRIC networks as seed ensembles, the reproduced networks with reference differences as single runs (mean over the seeds); + GBR: the average of the seed ensemble and the trees. Params as in Table~\SIref{tab:main_pp}. Lowest MAPE per column in bold.}
+\label{tab:ablation_pp}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lrccrccr}
+\toprule
+ & & \multicolumn{3}{c}{Battery-level CV} & \multicolumn{3}{c}{Cross-protocol} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Variant & Params & MAPE & $\Delta$ vs proposed & won & MAPE & $\Delta$ vs proposed & won \\
+\midrule
+SRIC-GBR & 500 trees & 0.75 & \multicolumn{2}{c}{reference} & 1.33 & \multicolumn{2}{c}{reference} \\
+SRIC-GBR (reduced) & 500 trees & \textbf{0.74} & $-0.00\pm0.01$ & 26 & 1.39 & $+0.06\pm0.04$ & 1 \\
+GBR (curve + 16 statistics) & 500 trees & 0.76 & $+0.02\pm0.02$ & 22 & 1.45 & $+0.12\pm0.16$ & 2 \\
+GBR (window charge + 16 statistics) & 500 trees & 0.76 & $+0.02\pm0.02$ & 22 & 1.30 & $-0.03\pm0.10$ & 8 \\
+GBR (SRIC without $t$) & 500 trees & 0.90 & $+0.16\pm0.03$ & 18 & 1.73 & $+0.40\pm0.21$ & 0 \\
+GBR (16 statistics + differences) & 500 trees & 0.79 & $+0.05\pm0.02$ & 16 & \textbf{1.29} & $-0.04\pm0.10$ & 8 \\
+GBR (16 statistics + $t$) & 500 trees & 0.85 & $+0.11\pm0.03$ & 14 & 1.38 & $+0.05\pm0.20$ & 7 \\
+SRIC-PINN & 45.0k & 1.65 & $+0.90\pm0.61$ & 10 & 1.43 & $+0.10\pm0.14$ & 7 \\
+SRIC-Net & 30.8k & 1.50 & $+0.75\pm0.54$ & 14 & 2.14 & $+0.81\pm0.71$ & 4 \\
+SRIC-PINN (reduced) & 44.2k & 0.89 & $+0.14\pm0.04$ & 19 & 1.40 & $+0.07\pm0.16$ & 6 \\
+SRIC-PINN (reduced), clipped inputs & 44.2k & 0.88 & $+0.14\pm0.03$ & 19 & 1.39 & $+0.06\pm0.16$ & 6 \\
+SRIC-Net (reduced) & 30.0k & 0.87 & $+0.12\pm0.04$ & 20 & 1.51 & $+0.18\pm0.19$ & 3 \\
+SRIC-PINN (reduced) + GBR & 44.2k + trees & 0.76 & $+0.02\pm0.02$ & 30 & 1.30 & $-0.03\pm0.10$ & 11 \\
+SRIC-PINN (reduced), clipped inputs + GBR & 44.2k + trees & 0.76 & $+0.02\pm0.02$ & 30 & 1.30 & $-0.03\pm0.10$ & 11 \\
+PI-MTL + $\Delta$statistics & 44.3k & 0.96 & $+0.21\pm0.05$ & 12 & 1.43 & $+0.10\pm0.18$ & 5 \\
+PINN4SOH + $\Delta$statistics & 16.5k & 1.41 & $+0.66\pm0.22$ & 9 & 6.38 & $+5.05\pm2.02$ & 0 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

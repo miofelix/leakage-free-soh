@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{Second round of the selection as it was run (training-cell scaling), with the dev cells' reference taken from the rows kept by the whole-life 3$\sigma$ filter (Table~\ref{tab:dev_transfer}: recomputed with the causal reference): ID, TR and $S$ as in Table~\ref{tab:dev_transfer}, in \%. Lowest value per column in bold.}
+\label{tab:dev_transfer_asrun}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccc}
+\toprule
+Candidate & ID & TR & $S$ \\
+\midrule
+SRIC-Net, seed ensemble & 0.99 & 6.80 & 3.90 \\
+SRIC-Net, seed ensemble, clipped inputs & 0.94 & 3.78 & 2.36 \\
+SRIC-Net, + GBR, average & 0.88 & 3.97 & 2.43 \\
+SRIC-Net, clipped inputs + GBR, average & 0.87 & 2.60 & 1.73 \\
+SRIC-PINN, seed ensemble & 0.93 & 7.37 & 4.15 \\
+SRIC-PINN, seed ensemble, clipped inputs & 0.89 & 4.10 & 2.50 \\
+SRIC-PINN, + GBR, average & 0.85 & 4.26 & 2.56 \\
+SRIC-PINN, clipped inputs + GBR, average & 0.84 & 2.75 & 1.79 \\
+SRIC-Net (reduced), seed ensemble & 0.96 & 6.93 & 3.95 \\
+SRIC-Net (reduced), seed ensemble, clipped inputs & 0.93 & 4.34 & 2.64 \\
+SRIC-Net (reduced), + GBR, average & 0.84 & 4.07 & 2.46 \\
+SRIC-Net (reduced), clipped inputs + GBR, average & 0.83 & 2.87 & 1.85 \\
+SRIC-PINN (reduced), seed ensemble & 0.89 & 5.37 & 3.13 \\
+SRIC-PINN (reduced), seed ensemble, clipped inputs & 0.86 & 3.42 & 2.14 \\
+SRIC-PINN (reduced), + GBR, average & \textbf{0.81} & 3.39 & 2.10 \\
+SRIC-PINN (reduced), clipped inputs + GBR, average & \textbf{0.81} & 2.59 & 1.70 \\
+SRIC-GBR & 0.93 & \textbf{2.33} & \textbf{1.63} \\
+SRIC-GBR (reduced) & 0.88 & 2.54 & 1.71 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

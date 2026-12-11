@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article given under preferred-citation."
+title: "leakage-free-soh: code of 'Leakage-free state-of-health estimation of lithium-ion batteries with self-referenced incremental capacity features'"
+type: software
+license: MIT
+repository-code: "https://github.com/miofelix/leakage-free-soh"
+keywords:
+  - lithium-ion battery
+  - state of health
+  - incremental capacity analysis
+  - data leakage
+  - physics-informed neural network
+  - gradient boosting
+authors:
+  - family-names: Yue
+    given-names: Yuntao
+    orcid: "https://orcid.org/0000-0003-2753-5534"
+    affiliation: "School of Intelligent Science and Technology, Beijing University of Civil Engineering and Architecture"
+  - family-names: Fan
+    given-names: Yu
+    orcid: "https://orcid.org/0009-0008-7774-3503"
+    affiliation: "School of Intelligent Science and Technology, Beijing University of Civil Engineering and Architecture"
+  - family-names: Ji
+    given-names: Peilin
+    orcid: "https://orcid.org/0009-0002-4931-146X"
+    affiliation: "School of Intelligent Science and Technology, Beijing University of Civil Engineering and Architecture"
+  - family-names: Shen
+    given-names: Yuanqi
+    orcid: "https://orcid.org/0009-0005-1416-9362"
+    affiliation: "College of Computer Science and Engineering, Shandong University of Science and Technology"
+preferred-citation:
+  type: article
+  title: "Leakage-free state-of-health estimation of lithium-ion batteries with self-referenced incremental capacity features"
+  status: submitted
+  journal: "Ionics"
+  authors:
+    - family-names: Yue
+      given-names: Yuntao
+      orcid: "https://orcid.org/0000-0003-2753-5534"
+    - family-names: Fan
+      given-names: Yu
+      orcid: "https://orcid.org/0009-0008-7774-3503"
+    - family-names: Ji
+      given-names: Peilin
+      orcid: "https://orcid.org/0009-0002-4931-146X"
+    - family-names: Shen
+      given-names: Yuanqi
+      orcid: "https://orcid.org/0009-0005-1416-9362"

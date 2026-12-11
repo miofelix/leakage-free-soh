@@ -1,0 +1,30 @@
+{
+ "job": {
+  "exp": "ictest_lf",
+  "model": "ICPINN-dh",
+  "tag": "lr0.005",
+  "setting": "all",
+  "seed": 0
+ },
+ "files": {
+  "pred.npz": {
+   "max_abs_diff": 0.0,
+   "n": 5368,
+   "mape_fresh": 0.7307690191691435,
+   "mape_archived": 0.7307690191691435
+  },
+  "pred_causal.npz": {
+   "max_abs_diff": 0.0,
+   "n": 5368,
+   "mape_fresh": 0.6977047550682858,
+   "mape_archived": 0.6977047550682858
+  },
+  "pred_causal_clip.npz": {
+   "max_abs_diff": 0.0,
+   "n": 5368,
+   "mape_fresh": 0.6978843987266999,
+   "mape_archived": 0.6978843987266999
+  }
+ },
+ "fresh_json_mape": 0.7307690191691435
+}

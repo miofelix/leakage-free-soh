@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Battery-level cross-validation on XJTU under the per-battery scaling of the PINN4SOH loader (used in our PI-MTL reproduction): MAPE (\%) per cycling protocol, mean over its cells (networks: mean over the seeds of the single-run MAPE; SRIC-PINN (reduced): seed ensemble).}
+\label{tab:protocols_pp}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccc}
+\toprule
+Model & 2C & 3C & R2.5 & R3 & RW & Sat. \\
+\midrule
+MLP & 0.85 & 1.19 & 0.97 & 0.83 & 1.00 & 1.33 \\
+CNN & 0.78 & 1.24 & 1.02 & 0.85 & 1.03 & 1.24 \\
+LSTM & 0.65 & 1.09 & 0.88 & 0.82 & 0.93 & 1.25 \\
+Transformer & 0.70 & 1.07 & 0.86 & 0.82 & 0.87 & 1.21 \\
+PINN4SOH & 0.82 & 1.16 & 0.96 & 0.81 & 0.91 & 1.33 \\
+PI-MTL & 0.71 & 1.12 & 0.90 & 0.73 & 0.85 & 1.26 \\
+GBR (16 statistics + $t$) & 0.60 & 0.97 & 0.81 & 0.74 & 0.80 & 1.10 \\
+SRIC-PINN (reduced) & 0.55 & 1.01 & 0.87 & \textbf{0.65} & 0.96 & 1.18 \\
+SRIC-GBR (proposed) & \textbf{0.42} & \textbf{0.80} & \textbf{0.66} & 0.71 & \textbf{0.78} & \textbf{1.06} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

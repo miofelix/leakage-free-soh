@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\caption{Test results on XJTU under the leakage-free evaluation (MAPE, \%), retrospective: the XJTU test results informed the input design and the selection criterion (Section~\ref{sec:protocol}). Fixed split: all-dataset model; single-protocol: mean over the six protocol models; CV: battery-level cross-validation, mean over the 55 cells; cross-protocol: the 15 pairs (MAPE of each model: Table~\ref{tab:transfer}, column All). Scored rows: the filtered benchmark rows, kept by the three-sigma filter over each cell's whole record, without its last kept row; on all finite records of the released feature files the CV MAPE is 0.80\% for SRIC-GBR against 1.28\% for PI-MTL (51 of 55 cells; Online Resource~1, Section~\SIref{si:allrows}). Networks: mean of the single runs over the seeds (10 in the fixed split, 3 in the CV and the pairs), seed ensemble in parentheses. $\Delta$: paired difference to PI-MTL (negative: more accurate) per cell ($\pm$ bootstrap SE) or per pair ($\pm$ jackknife SE), cells or pairs won in parentheses. 25-NN: mean label of the 25 training rows nearest in $t$, from all training rows or, $^a$, from those of the test cell's protocol (in the pairs: of the training protocol with its charge current, or all training rows if none has it). Lowest value per column in bold.}
+\label{tab:main_lf}
+\footnotesize
+\setlength{\tabcolsep}{3.3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccc}
+\toprule
+ & Fixed split & Single-prot. & \multicolumn{2}{c}{Battery-level CV} & Cross-protocol \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-3}\cmidrule(lr){4-5}\cmidrule(lr){6-6}
+Model & MAPE & MAPE & MAPE & $\Delta$ vs PI-MTL & $\Delta$ vs PI-MTL \\
+\midrule
+25-NN on $t$ alone & 2.45 & 1.04 & 2.82 & $+1.62\pm0.13$ (2) & $+0.36\pm1.16$ (5) \\
+25-NN on $t$, per protocol$^a$ & 0.98 & 1.04 & 1.46 & $+0.26\pm0.09$ (23) & $+0.10\pm1.11$ (5) \\
+\midrule
+MLP & 0.88 (0.82) & 0.76 (0.70) & 1.03 (0.98) & $-0.17\pm0.03$ (46) & $+0.13\pm1.27$ (5) \\
+CNN & 0.86 (0.74) & 0.96 (0.76) & 1.04 (0.95) & $-0.16\pm0.03$ (42) & $+0.43\pm2.72$ (6) \\
+LSTM & 0.91 (0.81) & 0.81 (0.77) & 1.09 (1.02) & $-0.11\pm0.04$ (38) & $-0.65\pm0.84$ (7) \\
+Transformer & 0.88 (0.81) & 0.74 (0.70) & 0.99 (0.94) & $-0.21\pm0.04$ (41) & $-0.74\pm0.90$ (6) \\
+PINN4SOH & 1.07 (1.01) & 0.79 (0.76) & 1.19 (1.14) & $-0.01\pm0.02$ (29) & $+2.78\pm2.69$ (2) \\
+PI-MTL & 1.07 (1.00) & 0.76 (0.72) & 1.20 (1.13) & reference & reference \\
+\midrule
+GBR (16 statistics + $t$) & 0.84 & 0.73 & 0.96 & $-0.24\pm0.04$ (44) & $-1.21\pm1.21$ (11) \\
+\midrule
+SRIC-GBR (proposed) & \textbf{0.65} & \textbf{0.60} & \textbf{0.74} & $-0.46\pm0.05$ (52) & $-1.41\pm1.26$ (12) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

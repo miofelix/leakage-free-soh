@@ -1,0 +1,14 @@
+{
+ "train-stats": {
+  "n_valid": 3358,
+  "n_train": 13431,
+  "first_cycle_in_training_pairs": 2689,
+  "frac": 0.800774270399047
+ },
+ "min-max": {
+  "n_valid": 3346,
+  "n_train": 13384,
+  "first_cycle_in_training_pairs": 2652,
+  "frac": 0.7925881649731022
+ }
+}

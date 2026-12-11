@@ -1,0 +1,41 @@
+\begin{table*}[t]
+\centering
+\caption{External validation on the TJU dataset (leakage-free evaluation, MAPE in \% on the filtered rows; all finite records: Online Resource~1, Section~\SIref{si:allrows}), each batch fitted separately. First in each block: the fixed-split test cells and the CV of these 26 cells, excluded from the TJU learning-rate selection, and the transfer with the networks at their XJTU learning rate (Online Resource~1, Section~\SIref{si:tju_protocol}). Fixed split: the test cells of PINN4SOH per batch (13, 11 and 2); CV: four folds per batch, mean over the cells; transfer: one condition left out, mean over the settings. Networks: mean of the single runs over the seeds, seed ensemble in parentheses, at the learning rate re-selected per batch unless stated. Reference of the test cells: the causal rule, adopted after the first results (original protocol: Online Resource~1, Table~\SIref{tab:tju_protocol_lf}). $^a$25-NN on $t$ from the training cells of the test cell's condition (transfer: of its charge rate, or all training cells if none has it). $^b$Pooled over the batches, added after the first results. $\Delta$: model minus PI-MTL per cell ($\pm$ bootstrap SE, stratified by batch and condition and, for the 26 cells, conditional on the observed strata) or per setting ($\pm$ SD$/\sqrt{11}$), cells or settings won in parentheses (of the 26 or 130 cells or the 11 settings). Trees on other inputs: Table~\ref{tab:inputs}. Lowest value per row in bold.}
+\label{tab:tju_lf}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccc}
+\toprule
+ & Control & \multicolumn{3}{c}{Networks} & Proposed \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-5}\cmidrule(lr){6-6}
+Setting & 25-NN on $t$$^a$ & PINN4SOH & PI-MTL & Transformer & SRIC-GBR \\
+\midrule
+\multicolumn{6}{l}{\emph{Fixed split}} \\
+\quad NCA & 2.10 & 0.64 (0.61) & 0.60 (0.58) & 0.57 (0.53) & \textbf{0.47} \\
+\quad NCM & 0.64 & 0.42 (0.39) & 0.50 (0.48) & 0.36 (0.33) & \textbf{0.30} \\
+\quad NCM+NCA & 1.13 & 1.31 (1.31) & 1.32 (1.32) & 1.24 (1.24) & \textbf{1.10} \\
+\addlinespace
+\multicolumn{6}{l}{\emph{Battery-level CV}} \\
+\quad 26 test cells$^b$ & 1.48 & 0.72 (0.69) & 0.66 (0.63) & 0.60 (0.58) & \textbf{0.51} \\
+\quad $\Delta$ vs PI-MTL & $+0.83{\pm}0.17$ (5) & $+0.07{\pm}0.04$ (8) & reference & $-0.06{\pm}0.02$ (18) & $-0.14{\pm}0.05$ (16) \\
+\quad All 130 cells$^b$ & 1.42 & 0.76 (0.73) & 0.68 (0.65) & 0.62 (0.59) & \textbf{0.51} \\
+\quad $\Delta$ vs PI-MTL & $+0.74{\pm}0.07$ (24) & $+0.08{\pm}0.02$ (41) & reference & $-0.06{\pm}0.02$ (83) & $-0.17{\pm}0.04$ (79) \\
+\quad NCA & 2.07 & 0.94 (0.90) & 0.79 (0.76) & 0.72 (0.69) & \textbf{0.59} \\
+\quad NCM & 0.74 & 0.55 (0.53) & 0.53 (0.51) & 0.47 (0.44) & \textbf{0.37} \\
+\quad NCM+NCA & 0.74 & 0.72 (\textbf{0.71}) & 0.76 (0.74) & 0.78 (0.76) & 0.83 \\
+\addlinespace
+\multicolumn{6}{l}{\emph{Transfer (one condition left out), networks at their XJTU learning rate, without TJU retuning}} \\
+\quad All 11 settings & 2.75 & 4.25 (3.52) & 2.91 (2.52) & 2.66 (2.35) & \textbf{1.63} \\
+\quad $\Delta$ vs PI-MTL & $-0.16{\pm}0.36$ (7) & $+1.34{\pm}0.81$ (3) & reference & $-0.25{\pm}0.31$ (6) & $-1.28{\pm}0.40$ (9) \\
+\quad NCA & 4.38 & 7.47 (5.90) & 4.68 (3.91) & 3.91 (3.44) & \textbf{2.63} \\
+\quad NCM & 2.06 & 2.37 (2.33) & 2.10 (1.96) & 2.34 (2.00) & \textbf{0.84} \\
+\quad NCM+NCA & \textbf{0.71} & 0.75 (0.74) & 0.77 (0.76) & 0.91 (0.90) & 0.75 \\
+\addlinespace
+\multicolumn{6}{l}{\emph{Transfer, networks at the re-selected learning rate}} \\
+\quad All 11 settings & 2.75 & 5.54 (4.56) & 3.58 (2.92) & 2.66 (2.35) & \textbf{1.63} \\
+\quad $\Delta$ vs PI-MTL & $-0.83{\pm}0.35$ (8) & $+1.96{\pm}1.89$ (5) & reference & $-0.92{\pm}0.67$ (6) & $-1.95{\pm}0.84$ (9) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

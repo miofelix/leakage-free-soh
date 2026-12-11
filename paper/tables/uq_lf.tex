@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Uncertainty scores under the leakage-free evaluation: Spearman correlation with the absolute error of the estimate (networks: seed ensemble; trees: their one fit) and relative risk at 80\% coverage (mean absolute error of the 80\% least uncertain samples divided by that of all samples; 1 = uninformative); computed per setting and averaged over the 12 CV folds and the 15 pairs. $^a$Absolute difference between the trees' estimate and the seed-ensemble estimate of SRIC-PINN (reduced), as a score for the trees' error (Section~\SIref{si:uq}).}
+\label{tab:uq_lf}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{2}{c}{Fixed split} & \multicolumn{2}{c}{Battery-level CV} & \multicolumn{2}{c}{Cross-protocol} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Model & Score & Spearman & Rel. risk & Spearman & Rel. risk & Spearman & Rel. risk \\
+\midrule
+SRIC-GBR (proposed) & disagreement$^a$ & 0.31 & 0.82 & 0.30 & 0.81 & 0.31 & 0.83 \\
+\midrule
+SRIC-PINN (reduced) & seed spread & 0.28 & 0.89 & 0.18 & 0.91 & 0.66 & 0.64 \\
+PI-MTL & seed spread & 0.44 & 0.74 & 0.24 & 0.89 & 0.53 & 0.72 \\
+PI-MTL & DAGMM energy & 0.21 & 0.97 & 0.19 & 0.96 & 0.47 & 0.79 \\
+PINN4SOH & seed spread & 0.20 & 0.87 & 0.19 & 0.90 & 0.58 & 0.66 \\
+LSTM & seed spread & 0.40 & 0.72 & 0.34 & 0.81 & 0.52 & 0.77 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

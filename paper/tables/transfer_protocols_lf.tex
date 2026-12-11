@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Cross-protocol transfer by the protocol of the test cells (leakage-free evaluation): MAPE (\%) of the test rows of each protocol, averaged over the 10 of the 15 pairs in which it is not a training protocol. The label (Table~\ref{tab:labels}) is the discharge capacity at 1C for 2C, 3C, R3 and RW, at 0.5C for Satellite and at the scheduled rate (0.5--5C) for R2.5. Networks: mean over the seeds of the single-run MAPE. Lowest value per column in bold.}
+\label{tab:transfer_protocols}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccc}
+\toprule
+Model & 2C & 3C & R2.5 & R3 & RW & Sat. \\
+\midrule
+MLP & 2.63 & 6.82 & 2.47 & 3.16 & 6.88 & 3.28 \\
+CNN & 2.18 & 9.18 & 2.53 & 3.33 & 7.34 & 3.11 \\
+LSTM & 1.99 & 3.38 & 2.40 & 3.48 & 2.78 & 3.32 \\
+Transformer & 2.26 & 3.54 & 2.44 & 3.03 & 2.85 & 3.01 \\
+PINN4SOH & 4.47 & 10.58 & 4.90 & 5.46 & 9.78 & 7.74 \\
+PI-MTL & 2.67 & 3.79 & 2.89 & 3.91 & 4.20 & 4.53 \\
+GBR (16 statistics + $t$) & 2.11 & 2.97 & \textbf{2.01} & 2.76 & \textbf{2.54} & \textbf{2.06} \\
+SRIC-GBR (proposed) & \textbf{1.33} & \textbf{2.08} & 2.13 & \textbf{2.19} & 2.58 & 2.54 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

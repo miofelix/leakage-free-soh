@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# External code / raw data (fetched by scripts/get_data.sh)
+external/
+data/raw/
+data/XJTU/
+
+# Heavy run artefacts (checkpoints, per-epoch logs); aggregated results are tracked
+/runs/
+*.pth
+*.pt
+*.ckpt
+nohup.out
+*.log
+
+# raw per-run JSON (large); compact CSVs in results/runs/ are tracked instead
+results/raw/
+results/stale/
+logs/
+
+# IC study: raw per-run JSON, checkpoints and logs (compact CSVs in ic_study/results/ are tracked)
+ic_study/raw/
+ic_study/runs/
+ic_study/logs/
+
+# paper: raw predictions of the reference regressors (summaries in paper/results/ are tracked)
+paper/results/raw/
+
+# external validation (TJU): per-run outputs, raw predictions and logs (summaries in ext_study/results/ are tracked)
+ext_study/runs/
+ext_study/raw/
+ext_study/logs/

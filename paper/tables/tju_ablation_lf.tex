@@ -1,0 +1,36 @@
+\begin{table*}[t]
+\centering
+\caption{Inputs of the trees on the TJU dataset per batch (leakage-free evaluation, MAPE in \%; settings, means and paired differences as in Table~\ref{tab:tju_lf} of the article, except that in the transfer settings the comparator is PI-MTL with its learning rate re-selected on TJU (retuned), not at its XJTU learning rate; pooled values also in Table~\ref{tab:inputs}): gradient-boosted trees, unchanged from XJTU, on the 16 statistics and $t$, on the 16 statistics with their reference differences ($\Delta$), on these with the window charge $Q(4.20\,\mathrm{V})-Q(3.80\,\mathrm{V})$ and its reference difference in place of the IC curve (charge), on the IC curve and the 16 statistics without reference differences, on the SRIC input without the cycle index $t$, and on the full SRIC input (SRIC-GBR). $\Delta$ vs SRIC-GBR: variant minus SRIC-GBR, with the cells or settings in which the variant is more accurate in parentheses. Lowest value per row in bold.}
+\label{tab:tju_ablation_lf}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{5}{c}{Gradient-boosted trees on} & Proposed \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-7}
+Setting & 16 stat.\ + $t$ & 16 stat.\ + $\Delta$ & charge + 16 stat.\ + $\Delta$ & curve + 16 stat. & SRIC without $t$ & SRIC-GBR \\
+\midrule
+\multicolumn{7}{l}{\emph{Fixed split}} \\
+\quad NCA & 0.61 & 0.69 & 0.51 & \textbf{0.35} & 0.49 & 0.47 \\
+\quad NCM & 0.39 & 0.45 & 0.39 & \textbf{0.29} & 0.31 & 0.30 \\
+\quad NCM+NCA & 1.34 & 1.28 & 1.25 & 1.21 & \textbf{0.51} & 1.10 \\
+\addlinespace
+\multicolumn{7}{l}{\emph{Battery-level CV}} \\
+\quad NCA & 0.81 & 0.86 & 0.72 & \textbf{0.50} & 0.65 & 0.59 \\
+\quad NCM & 0.51 & 0.46 & 0.44 & \textbf{0.36} & 0.39 & 0.37 \\
+\quad NCM+NCA & 0.80 & 0.91 & 0.86 & \textbf{0.69} & 0.81 & 0.83 \\
+\quad All & 0.68 & 0.70 & 0.61 & \textbf{0.45} & 0.55 & 0.51 \\
+\quad $\Delta$ vs PI-MTL (of 130) & $+0.00\pm0.03$ (63) & $+0.02\pm0.04$ (70) & $-0.07\pm0.04$ (75) & $-0.23\pm0.03$ (98) & $-0.13\pm0.04$ (80) & $-0.17\pm0.04$ (79) \\
+\quad $\Delta$ vs SRIC-GBR (of 130) & $+0.17\pm0.03$ (41) & $+0.18\pm0.03$ (34) & $+0.10\pm0.02$ (36) & $-0.06\pm0.02$ (80) & $+0.04\pm0.01$ (37) & reference \\
+\addlinespace
+\multicolumn{7}{l}{\emph{Transfer (leave one condition out)}} \\
+\quad NCA & 3.81 & 3.01 & \textbf{2.06} & 3.18 & 2.84 & 2.63 \\
+\quad NCM & 1.84 & 1.87 & 1.36 & 0.90 & \textbf{0.74} & 0.84 \\
+\quad NCM+NCA & 0.87 & 1.09 & 0.90 & \textbf{0.65} & 1.03 & 0.75 \\
+\quad All & 2.47 & 2.17 & \textbf{1.55} & 1.87 & 1.78 & 1.63 \\
+\quad $\Delta$ vs PI-MTL retuned (of 11) & $-1.11\pm0.56$ (7) & $-1.41\pm0.82$ (8) & $-2.03\pm0.92$ (8) & $-1.71\pm0.79$ (9) & $-1.81\pm0.87$ (9) & $-1.95\pm0.84$ (9) \\
+\quad $\Delta$ vs SRIC-GBR (of 11) & $+0.84\pm0.35$ (3) & $+0.55\pm0.18$ (2) & $-0.08\pm0.20$ (4) & $+0.24\pm0.18$ (4) & $+0.15\pm0.10$ (5) & reference \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
