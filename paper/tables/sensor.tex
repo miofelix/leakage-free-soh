@@ -1,0 +1,54 @@
+\begin{table*}[t]
+\centering
+\caption{Errors added to the raw records of the XJTU test cells, trees unchanged (MAPE in \%, all finite records). Bias: mean change of the SRIC-GBR estimate in the CV, in \% of the SOH. Noise: mean of three realisations.}
+\label{tab:sensor}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lrcccccccc}
+\toprule
+ & & \multicolumn{4}{c}{Battery-level CV} & \multicolumn{4}{c}{Cross-protocol} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Error & Bias & SRIC-GBR & No ref. & Window total & 17 inputs & SRIC-GBR & No ref. & Window total & 17 inputs \\
+\midrule
+No added error &  & 0.80 & 0.86 & 0.86 & 1.03 & 2.14 & 2.50 & 2.15 & 2.36 \\
+\addlinespace
+\multicolumn{10}{l}{\emph{Voltage offset, whole record}} \\
+\quad $-5$\,mV & $+0.14$ & 0.88 & 0.95 & 0.95 & 1.05 & 2.15 & 2.55 & 2.15 & 2.38 \\
+\quad $-2$\,mV & $+0.02$ & 0.82 & 0.89 & 0.88 & 1.02 & 2.14 & 2.51 & 2.14 & 2.36 \\
+\quad $-1$\,mV & $-0.01$ & 0.81 & 0.88 & 0.87 & 1.02 & 2.15 & 2.51 & 2.15 & 2.36 \\
+\quad $+1$\,mV & $-0.00$ & 0.80 & 0.87 & 0.86 & 1.03 & 2.14 & 2.48 & 2.15 & 2.36 \\
+\quad $+2$\,mV & $-0.05$ & 0.81 & 0.87 & 0.87 & 1.04 & 2.14 & 2.49 & 2.16 & 2.36 \\
+\quad $+5$\,mV & $-0.20$ & 0.86 & 0.94 & 0.89 & 1.07 & 2.13 & 2.51 & 2.15 & 2.37 \\
+\addlinespace
+\multicolumn{10}{l}{\emph{Voltage offset after the tenth record}} \\
+\quad $-5$\,mV & $+0.14$ & 0.89 & 0.95 & 0.95 & 1.05 & 2.16 & 2.55 & 2.19 & 2.38 \\
+\quad $-2$\,mV & $+0.03$ & 0.83 & 0.89 & 0.88 & 1.02 & 2.15 & 2.51 & 2.16 & 2.36 \\
+\quad $+2$\,mV & $-0.06$ & 0.81 & 0.87 & 0.87 & 1.04 & 2.15 & 2.49 & 2.15 & 2.36 \\
+\quad $+5$\,mV & $-0.22$ & 0.87 & 0.94 & 0.90 & 1.07 & 2.16 & 2.51 & 2.16 & 2.37 \\
+\addlinespace
+\multicolumn{10}{l}{\emph{Current gain error, whole record}} \\
+\quad $-1.0$\% & $-0.03$ & 0.81 & 0.87 & 0.88 & 1.03 & 2.15 & 2.51 & 2.14 & 2.35 \\
+\quad $-0.5$\% & $-0.01$ & 0.80 & 0.86 & 0.87 & 1.03 & 2.15 & 2.51 & 2.15 & 2.36 \\
+\quad $-0.1$\% & $-0.01$ & 0.80 & 0.86 & 0.86 & 1.03 & 2.14 & 2.50 & 2.15 & 2.36 \\
+\quad $+0.1$\% & $-0.01$ & 0.80 & 0.86 & 0.86 & 1.02 & 2.14 & 2.49 & 2.15 & 2.36 \\
+\quad $+0.5$\% & $-0.01$ & 0.80 & 0.86 & 0.86 & 1.03 & 2.13 & 2.48 & 2.15 & 2.34 \\
+\quad $+1.0$\% & $-0.03$ & 0.81 & 0.87 & 0.87 & 1.03 & 2.12 & 2.46 & 2.14 & 2.32 \\
+\addlinespace
+\multicolumn{10}{l}{\emph{Current gain error after the tenth record}} \\
+\quad $-1.0$\% & $-0.03$ & 0.81 & 0.87 & 0.88 & 1.03 & 2.14 & 2.51 & 2.15 & 2.35 \\
+\quad $-0.5$\% & $-0.01$ & 0.80 & 0.86 & 0.87 & 1.03 & 2.14 & 2.51 & 2.15 & 2.36 \\
+\quad $+0.5$\% & $+0.01$ & 0.80 & 0.86 & 0.87 & 1.03 & 2.14 & 2.48 & 2.14 & 2.34 \\
+\quad $+1.0$\% & $+0.02$ & 0.82 & 0.87 & 0.89 & 1.03 & 2.12 & 2.46 & 2.12 & 2.32 \\
+\addlinespace
+\multicolumn{10}{l}{\emph{Voltage noise (SD)}} \\
+\quad 0.1\,mV & $-0.02$ & 0.80 & 0.86 & 0.86 & 1.03 & 2.14 & 2.50 & 2.15 & 2.36 \\
+\quad 0.2\,mV & $-0.05$ & 0.82 & 0.88 & 0.86 & 1.03 & 2.15 & 2.51 & 2.16 & 2.36 \\
+\quad 0.5\,mV & $-0.13$ & 0.89 & 0.97 & 0.88 & 1.04 & 2.20 & 2.53 & 2.15 & 2.36 \\
+\quad 1.0\,mV & $-0.24$ & 1.01 & 1.11 & 0.92 & 1.07 & 2.29 & 2.58 & 2.16 & 2.37 \\
+\addlinespace
+\multicolumn{10}{l}{\emph{Current noise (SD)}} \\
+\quad 0.1\% & $-0.01$ & 0.80 & 0.86 & 0.86 & 1.03 & 2.14 & 2.50 & 2.15 & 2.36 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

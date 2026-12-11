@@ -1,0 +1,560 @@
+{
+ "method": "For every XJTU cell and raw cycle charged at its protocol's current (maximum charge current within 0.5 A of 4 or 6 A), the CC part of the charge inside the 3.80--4.20 V window (current within 5% of that maximum) gives the mean recorded cell temperature over the window and the temperature rise across it.  Early life: the first ten such cycles of a cell; late life: the last ten.  Cells are grouped by their charge current (4 A: 2C, R2.5, R3, Satellite; 6 A: 3C, RW), with medians over the cells.  The raw temperature_C channel is used as recorded (no compensation).",
+ "groups": {
+  "4 A": {
+   "early_mean": 30.109191228291955,
+   "late_mean": 26.36865325959823,
+   "early_rise": 1.5650000000000004,
+   "late_rise": 2.42,
+   "n_cells": 32
+  },
+  "6 A": {
+   "early_mean": 28.91172580400265,
+   "late_mean": 28.94097259649764,
+   "early_rise": 7.2200000000000015,
+   "late_rise": 9.320000000000002,
+   "n_cells": 23
+  }
+ },
+ "per_protocol": {
+  "2C": {
+   "early_mean": 31.31116970647081,
+   "late_mean": 27.103734611977288,
+   "early_rise": 1.865000000000001,
+   "late_rise": 3.405,
+   "n_cells": 8
+  },
+  "R2.5": {
+   "early_mean": 31.445020513252132,
+   "late_mean": 27.709246707123764,
+   "early_rise": 1.4950000000000003,
+   "late_rise": 1.9949999999999994,
+   "n_cells": 8
+  },
+  "R3": {
+   "early_mean": 30.0099797419822,
+   "late_mean": 25.569597890793666,
+   "early_rise": 1.4549999999999996,
+   "late_rise": 1.88,
+   "n_cells": 8
+  },
+  "satellite": {
+   "early_mean": 29.071896321602523,
+   "late_mean": 24.417690162873733,
+   "early_rise": 3.1850000000000005,
+   "late_rise": 3.7349999999999994,
+   "n_cells": 8
+  },
+  "3C": {
+   "early_mean": 33.109963616746846,
+   "late_mean": 29.009357519702736,
+   "early_rise": 7.3,
+   "late_rise": 9.540000000000001,
+   "n_cells": 15
+  },
+  "RW": {
+   "early_mean": 27.885700700714107,
+   "late_mean": 27.722617976649502,
+   "early_rise": 6.640000000000001,
+   "late_rise": 8.375,
+   "n_cells": 8
+  }
+ },
+ "cells": {
+  "2C_battery-1": {
+   "protocol": "2C",
+   "current": 4,
+   "n_cycles": 389,
+   "early_mean": 31.549320333316917,
+   "late_mean": 27.89726830682816,
+   "early_rise": 2.2499999999999987,
+   "late_rise": 3.45
+  },
+  "2C_battery-2": {
+   "protocol": "2C",
+   "current": 4,
+   "n_cycles": 406,
+   "early_mean": 31.754811384222563,
+   "late_mean": 26.949557599388907,
+   "early_rise": 2.2500000000000027,
+   "late_rise": 3.3599999999999994
+  },
+  "2C_battery-3": {
+   "protocol": "2C",
+   "current": 4,
+   "n_cycles": 392,
+   "early_mean": 31.345347609634594,
+   "late_mean": 27.257911624565672,
+   "early_rise": 2.2299999999999995,
+   "late_rise": 3.5499999999999994
+  },
+  "2C_battery-4": {
+   "protocol": "2C",
+   "current": 4,
+   "n_cycles": 395,
+   "early_mean": 31.276991803307027,
+   "late_mean": 27.397086924603173,
+   "early_rise": 2.140000000000001,
+   "late_rise": 3.5799999999999996
+  },
+  "2C_battery-5": {
+   "protocol": "2C",
+   "current": 4,
+   "n_cycles": 402,
+   "early_mean": 29.800533663078788,
+   "late_mean": 25.505234157230063,
+   "early_rise": 1.269999999999999,
+   "late_rise": 2.6299999999999994
+  },
+  "2C_battery-6": {
+   "protocol": "2C",
+   "current": 4,
+   "n_cycles": 407,
+   "early_mean": 29.968658735914584,
+   "late_mean": 26.21152777009521,
+   "early_rise": 1.2800000000000005,
+   "late_rise": 2.7
+  },
+  "2C_battery-7": {
+   "protocol": "2C",
+   "current": 4,
+   "n_cycles": 401,
+   "early_mean": 31.46460169100725,
+   "late_mean": 27.592800204154447,
+   "early_rise": 1.5900000000000012,
+   "late_rise": 3.7900000000000005
+  },
+  "2C_battery-8": {
+   "protocol": "2C",
+   "current": 4,
+   "n_cycles": 419,
+   "early_mean": 29.88127928784465,
+   "late_mean": 25.75855417496685,
+   "early_rise": 1.52,
+   "late_rise": 2.72
+  },
+  "3C_battery-1": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 298,
+   "early_mean": 34.70850082431978,
+   "late_mean": 29.787005874937325,
+   "early_rise": 7.05,
+   "late_rise": 10.120000000000001
+  },
+  "3C_battery-10": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 163,
+   "early_mean": 27.79176436936903,
+   "late_mean": 28.94097259649764,
+   "early_rise": 7.730000000000001,
+   "late_rise": 8.16
+  },
+  "3C_battery-11": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 130,
+   "early_mean": 28.647568270998658,
+   "late_mean": 29.873121882186204,
+   "early_rise": 8.330000000000002,
+   "late_rise": 9.369999999999997
+  },
+  "3C_battery-12": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 211,
+   "early_mean": 28.769645923029184,
+   "late_mean": 29.009357519702736,
+   "early_rise": 8.89,
+   "late_rise": 9.540000000000001
+  },
+  "3C_battery-13": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 225,
+   "early_mean": 30.31075689805749,
+   "late_mean": 29.642247901473855,
+   "early_rise": 10.690000000000001,
+   "late_rise": 10.290000000000001
+  },
+  "3C_battery-14": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 146,
+   "early_mean": 26.807607256459523,
+   "late_mean": 27.733915747813672,
+   "early_rise": 6.709999999999999,
+   "late_rise": 7.2
+  },
+  "3C_battery-15": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 167,
+   "early_mean": 26.944454549747537,
+   "late_mean": 27.723928212463658,
+   "early_rise": 7.31,
+   "late_rise": 7.5600000000000005
+  },
+  "3C_battery-2": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 291,
+   "early_mean": 35.316527592883645,
+   "late_mean": 29.136732697895535,
+   "early_rise": 7.3,
+   "late_rise": 9.749999999999998
+  },
+  "3C_battery-3": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 285,
+   "early_mean": 37.91944909610892,
+   "late_mean": 31.161419491130754,
+   "early_rise": 8.679999999999998,
+   "late_rise": 11.489999999999998
+  },
+  "3C_battery-4": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 321,
+   "early_mean": 35.06777563486436,
+   "late_mean": 27.807635577190617,
+   "early_rise": 7.130000000000001,
+   "late_rise": 8.489999999999998
+  },
+  "3C_battery-5": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 296,
+   "early_mean": 34.54201766995063,
+   "late_mean": 28.730538171213812,
+   "early_rise": 6.42,
+   "late_rise": 9.760000000000002
+  },
+  "3C_battery-6": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 321,
+   "early_mean": 33.98311034524213,
+   "late_mean": 29.015192808031042,
+   "early_rise": 6.19,
+   "late_rise": 10.059999999999999
+  },
+  "3C_battery-7": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 318,
+   "early_mean": 34.8780931736861,
+   "late_mean": 28.564464958778967,
+   "early_rise": 6.65,
+   "late_rise": 9.890000000000002
+  },
+  "3C_battery-8": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 269,
+   "early_mean": 33.109963616746846,
+   "late_mean": 28.257998614690315,
+   "early_rise": 5.859999999999999,
+   "late_rise": 8.6
+  },
+  "3C_battery-9": {
+   "protocol": "3C",
+   "current": 6,
+   "n_cycles": 286,
+   "early_mean": 28.210763625759164,
+   "late_mean": 29.483409757002885,
+   "early_rise": 8.41,
+   "late_rise": 9.349999999999998
+  },
+  "R2.5_battery-1": {
+   "protocol": "R2.5",
+   "current": 4,
+   "n_cycles": 591,
+   "early_mean": 32.21071517494913,
+   "late_mean": 28.426361027253165,
+   "early_rise": 1.6300000000000003,
+   "late_rise": 1.8900000000000001
+  },
+  "R2.5_battery-2": {
+   "protocol": "R2.5",
+   "current": 4,
+   "n_cycles": 551,
+   "early_mean": 32.18066445828971,
+   "late_mean": 29.08219594295941,
+   "early_rise": 1.5299999999999998,
+   "late_rise": 2.1299999999999994
+  },
+  "R2.5_battery-3": {
+   "protocol": "R2.5",
+   "current": 4,
+   "n_cycles": 666,
+   "early_mean": 31.583678713307496,
+   "late_mean": 27.654344648393096,
+   "early_rise": 1.5399999999999991,
+   "late_rise": 1.8800000000000001
+  },
+  "R2.5_battery-4": {
+   "protocol": "R2.5",
+   "current": 4,
+   "n_cycles": 556,
+   "early_mean": 34.19660002191554,
+   "late_mean": 27.985808306938424,
+   "early_rise": 1.7500000000000004,
+   "late_rise": 2.15
+  },
+  "R2.5_battery-5": {
+   "protocol": "R2.5",
+   "current": 4,
+   "n_cycles": 561,
+   "early_mean": 31.263324514183445,
+   "late_mean": 27.692641339092187,
+   "early_rise": 1.2799999999999998,
+   "late_rise": 2.19
+  },
+  "R2.5_battery-6": {
+   "protocol": "R2.5",
+   "current": 4,
+   "n_cycles": 541,
+   "early_mean": 31.306362313196765,
+   "late_mean": 27.67501153237315,
+   "early_rise": 1.4600000000000009,
+   "late_rise": 2.0199999999999996
+  },
+  "R2.5_battery-7": {
+   "protocol": "R2.5",
+   "current": 4,
+   "n_cycles": 526,
+   "early_mean": 31.25866790394352,
+   "late_mean": 27.72585207515534,
+   "early_rise": 1.4500000000000006,
+   "late_rise": 1.9699999999999993
+  },
+  "R2.5_battery-8": {
+   "protocol": "R2.5",
+   "current": 4,
+   "n_cycles": 616,
+   "early_mean": 31.1922819468226,
+   "late_mean": 26.786290562532166,
+   "early_rise": 1.4100000000000001,
+   "late_rise": 1.8100000000000005
+  },
+  "R3_battery-1": {
+   "protocol": "R3",
+   "current": 4,
+   "n_cycles": 798,
+   "early_mean": 31.407139174247284,
+   "late_mean": 27.922951252699562,
+   "early_rise": 1.7499999999999993,
+   "late_rise": 2.21
+  },
+  "R3_battery-2": {
+   "protocol": "R3",
+   "current": 4,
+   "n_cycles": 672,
+   "early_mean": 30.711965791431606,
+   "late_mean": 26.816522518128426,
+   "early_rise": 1.52,
+   "late_rise": 1.97
+  },
+  "R3_battery-3": {
+   "protocol": "R3",
+   "current": 4,
+   "n_cycles": 672,
+   "early_mean": 30.05321234758271,
+   "late_mean": 25.583611686130332,
+   "early_rise": 1.2300000000000004,
+   "late_rise": 1.8499999999999996
+  },
+  "R3_battery-4": {
+   "protocol": "R3",
+   "current": 4,
+   "n_cycles": 726,
+   "early_mean": 29.650157359964574,
+   "late_mean": 25.252544787782405,
+   "early_rise": 1.1500000000000008,
+   "late_rise": 1.7700000000000002
+  },
+  "R3_battery-5": {
+   "protocol": "R3",
+   "current": 4,
+   "n_cycles": 738,
+   "early_mean": 29.966747136381684,
+   "late_mean": 25.555584095457004,
+   "early_rise": 1.5,
+   "late_rise": 1.9799999999999998
+  },
+  "R3_battery-6": {
+   "protocol": "R3",
+   "current": 4,
+   "n_cycles": 714,
+   "early_mean": 29.864536119149875,
+   "late_mean": 25.278241719430035,
+   "early_rise": 1.409999999999999,
+   "late_rise": 1.86
+  },
+  "R3_battery-7": {
+   "protocol": "R3",
+   "current": 4,
+   "n_cycles": 600,
+   "early_mean": 29.949612232314657,
+   "late_mean": 25.48017699556454,
+   "early_rise": 1.3799999999999997,
+   "late_rise": 1.65
+  },
+  "R3_battery-8": {
+   "protocol": "R3",
+   "current": 4,
+   "n_cycles": 750,
+   "early_mean": 30.165170109001203,
+   "late_mean": 25.999095092223577,
+   "early_rise": 1.5399999999999998,
+   "late_rise": 1.9
+  },
+  "RW_battery-1": {
+   "protocol": "RW",
+   "current": 6,
+   "n_cycles": 160,
+   "early_mean": 26.391799037124013,
+   "late_mean": 26.739216325115695,
+   "early_rise": 5.359999999999999,
+   "late_rise": 7.38
+  },
+  "RW_battery-2": {
+   "protocol": "RW",
+   "current": 6,
+   "n_cycles": 260,
+   "early_mean": 28.91172580400265,
+   "late_mean": 30.315479237563306,
+   "early_rise": 7.830000000000001,
+   "late_rise": 8.68
+  },
+  "RW_battery-3": {
+   "protocol": "RW",
+   "current": 6,
+   "n_cycles": 290,
+   "early_mean": 29.71366306036787,
+   "late_mean": 29.970218619356906,
+   "early_rise": 7.959999999999999,
+   "late_rise": 9.320000000000002
+  },
+  "RW_battery-4": {
+   "protocol": "RW",
+   "current": 6,
+   "n_cycles": 210,
+   "early_mean": 27.986874976662108,
+   "late_mean": 28.087644653460888,
+   "early_rise": 7.2200000000000015,
+   "late_rise": 8.959999999999999
+  },
+  "RW_battery-5": {
+   "protocol": "RW",
+   "current": 6,
+   "n_cycles": 230,
+   "early_mean": 29.48701155059141,
+   "late_mean": 29.33090028433481,
+   "early_rise": 8.080000000000002,
+   "late_rise": 9.4
+  },
+  "RW_battery-6": {
+   "protocol": "RW",
+   "current": 6,
+   "n_cycles": 180,
+   "early_mean": 27.50289857545085,
+   "late_mean": 27.274996097801584,
+   "early_rise": 5.899999999999999,
+   "late_rise": 7.790000000000001
+  },
+  "RW_battery-7": {
+   "protocol": "RW",
+   "current": 6,
+   "n_cycles": 150,
+   "early_mean": 26.355499429297026,
+   "late_mean": 26.350784871947262,
+   "early_rise": 5.0600000000000005,
+   "late_rise": 6.579999999999998
+  },
+  "RW_battery-8": {
+   "protocol": "RW",
+   "current": 6,
+   "n_cycles": 170,
+   "early_mean": 27.784526424766106,
+   "late_mean": 27.357591299838116,
+   "early_rise": 6.0600000000000005,
+   "late_rise": 8.07
+  },
+  "Sim_satellite_battery-1": {
+   "protocol": "satellite",
+   "current": 4,
+   "n_cycles": 765,
+   "early_mean": 29.374304068483912,
+   "late_mean": 24.58028129545147,
+   "early_rise": 3.4799999999999995,
+   "late_rise": 4.4799999999999995
+  },
+  "Sim_satellite_battery-2": {
+   "protocol": "satellite",
+   "current": 4,
+   "n_cycles": 989,
+   "early_mean": 29.12069864429235,
+   "late_mean": 24.530966186177437,
+   "early_rise": 3.38,
+   "late_rise": 3.9800000000000004
+  },
+  "Sim_satellite_battery-3": {
+   "protocol": "satellite",
+   "current": 4,
+   "n_cycles": 732,
+   "early_mean": 28.610172988897318,
+   "late_mean": 26.52577874910125,
+   "early_rise": 2.5799999999999996,
+   "late_rise": 3.2900000000000005
+  },
+  "Sim_satellite_battery-4": {
+   "protocol": "satellite",
+   "current": 4,
+   "n_cycles": 760,
+   "early_mean": 29.153115597156862,
+   "late_mean": 23.351240120671825,
+   "early_rise": 3.419999999999999,
+   "late_rise": 3.8
+  },
+  "Sim_satellite_battery-5": {
+   "protocol": "satellite",
+   "current": 4,
+   "n_cycles": 1050,
+   "early_mean": 28.47292097597292,
+   "late_mean": 21.61603295332806,
+   "early_rise": 2.7700000000000005,
+   "late_rise": 4.1
+  },
+  "Sim_satellite_battery-6": {
+   "protocol": "satellite",
+   "current": 4,
+   "n_cycles": 867,
+   "early_mean": 28.24448980788312,
+   "late_mean": 25.51718398896292,
+   "early_rise": 2.4200000000000004,
+   "late_rise": 2.8200000000000007
+  },
+  "Sim_satellite_battery-7": {
+   "protocol": "satellite",
+   "current": 4,
+   "n_cycles": 765,
+   "early_mean": 29.116404860194116,
+   "late_mean": 23.673598866936633,
+   "early_rise": 3.1800000000000006,
+   "late_rise": 3.5800000000000005
+  },
+  "Sim_satellite_battery-8": {
+   "protocol": "satellite",
+   "current": 4,
+   "n_cycles": 849,
+   "early_mean": 29.02738778301093,
+   "late_mean": 24.304414139570024,
+   "early_rise": 3.1900000000000004,
+   "late_rise": 3.669999999999999
+  }
+ }
+}

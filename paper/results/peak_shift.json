@@ -1,0 +1,539 @@
+{
+ "method": "For every cell: the dQ/dV channel of the wide-window curves (3.60-4.19 V, 32 bins of 18.4 mV; the curves of Fig. 1d,\ndata/raw/derived/ic_curves.npz key '<cell>|w36') on the rows kept by the PINN4SOH three-sigma filter, the mean of the\nfirst ten and of the last ten finite curves, and the peak voltage of each mean curve from a three-point parabolic\nrefinement of its largest bin.  Summaries per charge current (4 A: 2C, R2.5, R3, Satellite; 6 A: 3C, RW) and per protocol:\nearly-life peak voltage and its shift by the end of the test (median, range over the cells).",
+ "cells": {
+  "2C_battery-1": {
+   "protocol": "2C",
+   "current": "4 A",
+   "early_V": 3.7781375630034044,
+   "late_V": 3.8294371624548442,
+   "shift_mV": 51.2995994514398
+  },
+  "2C_battery-2": {
+   "protocol": "2C",
+   "current": "4 A",
+   "early_V": 3.7771039717139128,
+   "late_V": 3.8447882251692205,
+   "shift_mV": 67.68425345530771
+  },
+  "2C_battery-3": {
+   "protocol": "2C",
+   "current": "4 A",
+   "early_V": 3.7798544034744075,
+   "late_V": 3.8331710408079416,
+   "shift_mV": 53.31663733353409
+  },
+  "2C_battery-4": {
+   "protocol": "2C",
+   "current": "4 A",
+   "early_V": 3.7789683923295967,
+   "late_V": 3.8459883656355824,
+   "shift_mV": 67.01997330598574
+  },
+  "2C_battery-5": {
+   "protocol": "2C",
+   "current": "4 A",
+   "early_V": 3.7832393808600293,
+   "late_V": 3.8456601901789136,
+   "shift_mV": 62.420809318884274
+  },
+  "2C_battery-6": {
+   "protocol": "2C",
+   "current": "4 A",
+   "early_V": 3.779606194891451,
+   "late_V": 3.8244054582269693,
+   "shift_mV": 44.79926333551809
+  },
+  "2C_battery-7": {
+   "protocol": "2C",
+   "current": "4 A",
+   "early_V": 3.776303160609029,
+   "late_V": 3.841907876235023,
+   "shift_mV": 65.60471562599402
+  },
+  "2C_battery-8": {
+   "protocol": "2C",
+   "current": "4 A",
+   "early_V": 3.7763541387369495,
+   "late_V": 3.849810272849192,
+   "shift_mV": 73.45613411224238
+  },
+  "3C_battery-1": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.825099109624462,
+   "late_V": 3.8764985997431296,
+   "shift_mV": 51.3994901186674
+  },
+  "3C_battery-10": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.848688342731954,
+   "late_V": 3.913145069901525,
+   "shift_mV": 64.45672716957107
+  },
+  "3C_battery-11": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.8499304733393442,
+   "late_V": 3.911118664558466,
+   "shift_mV": 61.18819121912189
+  },
+  "3C_battery-12": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.8436880222398964,
+   "late_V": 3.9028009045545673,
+   "shift_mV": 59.112882314670934
+  },
+  "3C_battery-13": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.831047565320736,
+   "late_V": 3.8997855434965727,
+   "shift_mV": 68.73797817583682
+  },
+  "3C_battery-14": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.8420515998439897,
+   "late_V": 3.9090426107332537,
+   "shift_mV": 66.99101088926396
+  },
+  "3C_battery-15": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.852734960698015,
+   "late_V": 3.921921130451919,
+   "shift_mV": 69.18616975390401
+  },
+  "3C_battery-2": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.8263285792151165,
+   "late_V": 3.8911568325382624,
+   "shift_mV": 64.8282533231459
+  },
+  "3C_battery-3": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.8044005951055033,
+   "late_V": 3.860636409041065,
+   "shift_mV": 56.23581393556165
+  },
+  "3C_battery-4": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.8179981205850804,
+   "late_V": 3.9007783933960867,
+   "shift_mV": 82.78027281100631
+  },
+  "3C_battery-5": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.817736058286926,
+   "late_V": 3.875217437875246,
+   "shift_mV": 57.48137958832
+  },
+  "3C_battery-6": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.8274611215445677,
+   "late_V": 3.900128934843293,
+   "shift_mV": 72.66781329872529
+  },
+  "3C_battery-7": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.813641705749687,
+   "late_V": 3.8449644990609118,
+   "shift_mV": 31.32279331122456
+  },
+  "3C_battery-8": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.8242280051615563,
+   "late_V": 3.8362989152343165,
+   "shift_mV": 12.070910072760288
+  },
+  "3C_battery-9": {
+   "protocol": "3C",
+   "current": "6 A",
+   "early_V": 3.840360381201025,
+   "late_V": 3.9106540272374275,
+   "shift_mV": 70.29364603640254
+  },
+  "R2.5_battery-1": {
+   "protocol": "R2.5",
+   "current": "4 A",
+   "early_V": 3.7834019413822504,
+   "late_V": 3.841699567700722,
+   "shift_mV": 58.2976263184718
+  },
+  "R2.5_battery-2": {
+   "protocol": "R2.5",
+   "current": "4 A",
+   "early_V": 3.7759991637939105,
+   "late_V": 3.809635860434938,
+   "shift_mV": 33.63669664102753
+  },
+  "R2.5_battery-3": {
+   "protocol": "R2.5",
+   "current": "4 A",
+   "early_V": 3.7778523554977315,
+   "late_V": 3.812092660029236,
+   "shift_mV": 34.240304531504506
+  },
+  "R2.5_battery-4": {
+   "protocol": "R2.5",
+   "current": "4 A",
+   "early_V": 3.7733118456835286,
+   "late_V": 3.7988270626606964,
+   "shift_mV": 25.515216977167743
+  },
+  "R2.5_battery-5": {
+   "protocol": "R2.5",
+   "current": "4 A",
+   "early_V": 3.779180785274644,
+   "late_V": 3.815472821176056,
+   "shift_mV": 36.29203590141161
+  },
+  "R2.5_battery-6": {
+   "protocol": "R2.5",
+   "current": "4 A",
+   "early_V": 3.7781574714113964,
+   "late_V": 3.810203745749618,
+   "shift_mV": 32.046274338221714
+  },
+  "R2.5_battery-7": {
+   "protocol": "R2.5",
+   "current": "4 A",
+   "early_V": 3.78097003845499,
+   "late_V": 3.804373063325205,
+   "shift_mV": 23.403024870215283
+  },
+  "R2.5_battery-8": {
+   "protocol": "R2.5",
+   "current": "4 A",
+   "early_V": 3.7774007185902825,
+   "late_V": 3.805275027640298,
+   "shift_mV": 27.874309050015533
+  },
+  "R3_battery-1": {
+   "protocol": "R3",
+   "current": "4 A",
+   "early_V": 3.7777868221931095,
+   "late_V": 3.8316307664678995,
+   "shift_mV": 53.843944274790005
+  },
+  "R3_battery-2": {
+   "protocol": "R3",
+   "current": "4 A",
+   "early_V": 3.776939730193447,
+   "late_V": 3.8066678361397983,
+   "shift_mV": 29.728105946351224
+  },
+  "R3_battery-3": {
+   "protocol": "R3",
+   "current": "4 A",
+   "early_V": 3.7792005398833792,
+   "late_V": 3.841442635500776,
+   "shift_mV": 62.24209561739657
+  },
+  "R3_battery-4": {
+   "protocol": "R3",
+   "current": "4 A",
+   "early_V": 3.7788056223207076,
+   "late_V": 3.8277485358962546,
+   "shift_mV": 48.94291357554703
+  },
+  "R3_battery-5": {
+   "protocol": "R3",
+   "current": "4 A",
+   "early_V": 3.7779371625482754,
+   "late_V": 3.8164524182618083,
+   "shift_mV": 38.515255713532866
+  },
+  "R3_battery-6": {
+   "protocol": "R3",
+   "current": "4 A",
+   "early_V": 3.782979668895025,
+   "late_V": 3.816550574530075,
+   "shift_mV": 33.57090563505017
+  },
+  "R3_battery-7": {
+   "protocol": "R3",
+   "current": "4 A",
+   "early_V": 3.782222639701951,
+   "late_V": 3.799801716419939,
+   "shift_mV": 17.579076717987974
+  },
+  "R3_battery-8": {
+   "protocol": "R3",
+   "current": "4 A",
+   "early_V": 3.7785199765100135,
+   "late_V": 3.8230813287077376,
+   "shift_mV": 44.56135219772417
+  },
+  "RW_battery-1": {
+   "protocol": "RW",
+   "current": "6 A",
+   "early_V": 3.852438114652255,
+   "late_V": 3.8320534592530247,
+   "shift_mV": -20.3846553992304
+  },
+  "RW_battery-2": {
+   "protocol": "RW",
+   "current": "6 A",
+   "early_V": 3.818914043537982,
+   "late_V": 3.835503124771871,
+   "shift_mV": 16.589081233889136
+  },
+  "RW_battery-3": {
+   "protocol": "RW",
+   "current": "6 A",
+   "early_V": 3.833514366191896,
+   "late_V": 3.8494501135551737,
+   "shift_mV": 15.935747363277741
+  },
+  "RW_battery-4": {
+   "protocol": "RW",
+   "current": "6 A",
+   "early_V": 3.8375595386361816,
+   "late_V": 3.8306233551342466,
+   "shift_mV": -6.936183501935034
+  },
+  "RW_battery-5": {
+   "protocol": "RW",
+   "current": "6 A",
+   "early_V": 3.832263941603245,
+   "late_V": 3.829670555874396,
+   "shift_mV": -2.5933857288489293
+  },
+  "RW_battery-6": {
+   "protocol": "RW",
+   "current": "6 A",
+   "early_V": 3.8392684136889415,
+   "late_V": 3.8305634529437573,
+   "shift_mV": -8.70496074518412
+  },
+  "RW_battery-7": {
+   "protocol": "RW",
+   "current": "6 A",
+   "early_V": 3.844278370699475,
+   "late_V": 3.908540521331824,
+   "shift_mV": 64.26215063234864
+  },
+  "RW_battery-8": {
+   "protocol": "RW",
+   "current": "6 A",
+   "early_V": 3.835350869741875,
+   "late_V": 3.925787220927619,
+   "shift_mV": 90.436351185744
+  },
+  "Sim_satellite_battery-1": {
+   "protocol": "satellite",
+   "current": "4 A",
+   "early_V": 3.7907403308548178,
+   "late_V": 3.837139075820868,
+   "shift_mV": 46.39874496605012
+  },
+  "Sim_satellite_battery-2": {
+   "protocol": "satellite",
+   "current": "4 A",
+   "early_V": 3.7854583048866406,
+   "late_V": 3.839738672035842,
+   "shift_mV": 54.280367149201595
+  },
+  "Sim_satellite_battery-3": {
+   "protocol": "satellite",
+   "current": "4 A",
+   "early_V": 3.796458486618391,
+   "late_V": 3.84386316112731,
+   "shift_mV": 47.404674508919165
+  },
+  "Sim_satellite_battery-4": {
+   "protocol": "satellite",
+   "current": "4 A",
+   "early_V": 3.789773249215523,
+   "late_V": 3.847639105318082,
+   "shift_mV": 57.86585610255868
+  },
+  "Sim_satellite_battery-5": {
+   "protocol": "satellite",
+   "current": "4 A",
+   "early_V": 3.788319495316576,
+   "late_V": 3.84687922645862,
+   "shift_mV": 58.5597311420436
+  },
+  "Sim_satellite_battery-6": {
+   "protocol": "satellite",
+   "current": "4 A",
+   "early_V": 3.7846545835059735,
+   "late_V": 3.8604491813071964,
+   "shift_mV": 75.79459780122289
+  },
+  "Sim_satellite_battery-7": {
+   "protocol": "satellite",
+   "current": "4 A",
+   "early_V": 3.7926914503795643,
+   "late_V": 3.8400326831768337,
+   "shift_mV": 47.34123279726931
+  },
+  "Sim_satellite_battery-8": {
+   "protocol": "satellite",
+   "current": "4 A",
+   "early_V": 3.7941497925298338,
+   "late_V": 3.846889516882081,
+   "shift_mV": 52.739724352247386
+  }
+ },
+ "by_current": {
+  "4 A": {
+   "early_V": {
+    "n": 32,
+    "median": 3.779190662579012,
+    "min": 3.7733118456835286,
+    "max": 3.796458486618391,
+    "q25": 3.7778359721715757,
+    "q75": 3.783715101913181
+   },
+   "shift_mV": {
+    "n": 32,
+    "median": 48.1737940422331,
+    "min": 17.579076717987974,
+    "max": 75.79459780122289,
+    "q25": 34.08940255888526,
+    "q75": 58.36315252436475
+   }
+  },
+  "6 A": {
+   "early_V": {
+    "n": 23,
+    "median": 3.833514366191896,
+    "min": 3.8044005951055033,
+    "max": 3.852734960698015,
+    "q25": 3.8246635573930092,
+    "q75": 3.8428698110419433
+   },
+   "shift_mV": {
+    "n": 23,
+    "median": 59.112882314670934,
+    "min": -20.3846553992304,
+    "max": 90.436351185744,
+    "q25": 16.262414298583437,
+    "q75": 67.8644945325504
+   }
+  }
+ },
+ "by_protocol": {
+  "2C": {
+   "early_V": {
+    "n": 8,
+    "median": 3.7785529776665006,
+    "min": 3.776303160609029,
+    "max": 3.7832393808600293,
+    "q25": 3.776916513469672,
+    "q75": 3.7796682470371903
+   },
+   "shift_mV": {
+    "n": 8,
+    "median": 64.01276247243915,
+    "min": 44.79926333551809,
+    "max": 73.45613411224238,
+    "q25": 52.81237786301052,
+    "q75": 67.18604334331624
+   }
+  },
+  "3C": {
+   "early_V": {
+    "n": 15,
+    "median": 3.8274611215445677,
+    "min": 3.8044005951055033,
+    "max": 3.852734960698015,
+    "q25": 3.8211130628733185,
+    "q75": 3.8428698110419433
+   },
+   "shift_mV": {
+    "n": 15,
+    "median": 64.45672716957107,
+    "min": 12.070910072760288,
+    "max": 82.78027281100631,
+    "q25": 56.85859676194083,
+    "q75": 68.96207396487041
+   }
+  },
+  "R2.5": {
+   "early_V": {
+    "n": 8,
+    "median": 3.7780049134545637,
+    "min": 3.7733118456835286,
+    "max": 3.7834019413822504,
+    "q25": 3.7770503298911895,
+    "q75": 3.779628098569731
+   },
+   "shift_mV": {
+    "n": 8,
+    "median": 32.84148548962462,
+    "min": 23.403024870215283,
+    "max": 58.2976263184718,
+    "q25": 27.284536031803587,
+    "q75": 34.75323737398128
+   }
+  },
+  "R3": {
+   "early_V": {
+    "n": 8,
+    "median": 3.7786627994153603,
+    "min": 3.776939730193447,
+    "max": 3.782979668895025,
+    "q25": 3.777899577459484,
+    "q75": 3.7799560648380224
+   },
+   "shift_mV": {
+    "n": 8,
+    "median": 41.53830395562852,
+    "min": 17.579076717987974,
+    "max": 62.24209561739657,
+    "q25": 32.610205712875434,
+    "q75": 50.16817125035777
+   }
+  },
+  "RW": {
+   "early_V": {
+    "n": 8,
+    "median": 3.8364552041890283,
+    "min": 3.818914043537982,
+    "max": 3.852438114652255,
+    "q25": 3.8332017600447332,
+    "q75": 3.840520902941575
+   },
+   "shift_mV": {
+    "n": 8,
+    "median": 6.671180817214406,
+    "min": -20.3846553992304,
+    "max": 90.436351185744,
+    "q25": -7.378377812747305,
+    "q75": 28.50734858350401
+   }
+  },
+  "satellite": {
+   "early_V": {
+    "n": 8,
+    "median": 3.7902567900351705,
+    "min": 3.7846545835059735,
+    "max": 3.796458486618391,
+    "q25": 3.787604197709092,
+    "q75": 3.7930560359171315
+   },
+   "shift_mV": {
+    "n": 8,
+    "median": 53.51004575072449,
+    "min": 46.39874496605012,
+    "max": 75.79459780122289,
+    "q25": 47.3888140810067,
+    "q75": 58.03932486242991
+   }
+  }
+ },
+ "current_shift_mV": 54.323703612884074
+}

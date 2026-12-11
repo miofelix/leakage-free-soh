@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\caption{Learners on the SRIC input (XJTU, leakage-free evaluation; MAPE in \% as in Table~\ref{tab:main_lf}). Networks: mean of 3 single runs, seed ensemble in parentheses. $\Delta$: learner minus SRIC-GBR, as in Table~\ref{tab:inputs}, for the SRIC networks and blends in their selected form (seed ensemble; average of ensemble and trees), for the reproduced networks with reference differences of their single runs. Clipped inputs: test inputs clipped to the training range. Reduced: curve, its difference, the 8 constant-voltage statistics and $t$. Lowest MAPE per column in bold.}
+\label{tab:learners}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lrcccc}
+\toprule
+ & & \multicolumn{2}{c}{Battery-level CV} & \multicolumn{2}{c}{Cross-protocol} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Learner & Params & MAPE & $\Delta$ vs SRIC-GBR & MAPE & $\Delta$ vs SRIC-GBR \\
+\midrule
+SRIC-Net & 30.8k & 1.00 (0.94) & $+0.20\pm0.23$ (34) & 7.98 (7.92) & $+5.83\pm4.02$ (0) \\
+SRIC-PINN & 45.0k & 1.15 (1.04) & $+0.30\pm0.34$ (35) & 8.37 (8.28) & $+6.19\pm4.71$ (1) \\
+SRIC-Net (reduced) & 30.0k & 0.81 (0.75) & $+0.01\pm0.06$ (30) & 7.98 (7.91) & $+5.82\pm3.67$ (0) \\
+SRIC-PINN (reduced) & 44.2k & 0.75 (0.69) & $-0.06\pm0.04$ (33) & 7.50 (7.43) & $+5.35\pm3.88$ (0) \\
+SRIC-PINN (reduced), clipped inputs & 44.2k & 0.76 (0.71) & $-0.04\pm0.05$ (33) & 5.22 (5.17) & $+3.08\pm2.24$ (1) \\
+SRIC-PINN (reduced) + GBR & 44.2k + trees & \textbf{0.68} & $-0.06\pm0.04$ (38) & 4.29 & $+2.20\pm1.74$ (2) \\
+SRIC-PINN (reduced), clipped inputs + GBR & 44.2k + trees & 0.69 & $-0.05\pm0.04$ (38) & 3.22 & $+1.13\pm0.93$ (3) \\
+\midrule
+PI-MTL + $\Delta$statistics & 44.3k & 1.06 (0.96) & $+0.32\pm0.05$ (11) & 3.54 (3.18) & $+1.46\pm0.84$ (1) \\
+PINN4SOH + $\Delta$statistics & 16.5k & 1.47 (1.35) & $+0.73\pm0.26$ (10) & 11.33 (11.25) & $+9.25\pm5.77$ (0) \\
+\midrule
+SRIC-GBR (reduced) & 500 trees & 0.77 & $+0.03\pm0.04$ (28) & 2.23 & $+0.15\pm0.14$ (5) \\
+\midrule
+SRIC-GBR (proposed) & 500 trees & 0.74 & reference & \textbf{2.09} & reference \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

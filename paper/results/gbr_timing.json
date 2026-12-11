@@ -1,0 +1,17 @@
+{
+ "cpu": "AMD EPYC 9A75 64-Core Processor",
+ "threads": "4",
+ "n_train_rows": 16789,
+ "n_inputs": 161,
+ "n_test_rows": 5368,
+ "build_inputs_s": 0.95,
+ "fit_predict_s": [
+  2.44,
+  2.43,
+  2.42,
+  2.42,
+  2.43
+ ],
+ "fit_predict_median_s": 2.43,
+ "test_MAPE": 0.6506297618936143
+}

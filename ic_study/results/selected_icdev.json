@@ -1,0 +1,153 @@
+{
+ "ICPINN-d": {
+  "overrides": {
+   "lr": 0.05,
+   "warmup_lr": 0.01,
+   "final_lr": 0.001
+  },
+  "tag": "lr0.05",
+  "dev_mape": 0.9685427497905661,
+  "dev_rmse": 1.1938282941390672,
+  "complete_grid": true,
+  "open_edges": [],
+  "grid": {
+   "lr": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+   ],
+   "lam": [
+    null
+   ]
+  }
+ },
+ "ICPINN-dh": {
+  "overrides": {
+   "lr": 0.02,
+   "warmup_lr": 0.004,
+   "final_lr": 0.0004
+  },
+  "tag": "lr0.02",
+  "dev_mape": 0.9386403888621577,
+  "dev_rmse": 1.1786807780827113,
+  "complete_grid": true,
+  "open_edges": [],
+  "grid": {
+   "lr": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05
+   ],
+   "lam": [
+    null
+   ]
+  }
+ },
+ "ICReg-d": {
+  "overrides": {
+   "lr": 0.05,
+   "warmup_lr": 0.01,
+   "final_lr": 0.001
+  },
+  "tag": "lr0.05",
+  "dev_mape": 1.0999838799518966,
+  "dev_rmse": 1.3033520120071487,
+  "complete_grid": true,
+  "open_edges": [],
+  "grid": {
+   "lr": [
+    0.001,
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+   ],
+   "lam": [
+    null
+   ]
+  }
+ },
+ "ICReg-dh": {
+  "overrides": {
+   "lr": 0.05,
+   "warmup_lr": 0.01,
+   "final_lr": 0.001
+  },
+  "tag": "lr0.05",
+  "dev_mape": 0.9742646861749896,
+  "dev_rmse": 1.19624081872488,
+  "complete_grid": true,
+  "open_edges": [],
+  "grid": {
+   "lr": [
+    0.0005,
+    0.001,
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+   ],
+   "lam": [
+    null
+   ]
+  }
+ },
+ "Ours-d": {
+  "overrides": {
+   "lr": 0.005,
+   "warmup_lr": 0.001,
+   "final_lr": 0.0001
+  },
+  "tag": "lr0.005",
+  "dev_mape": 0.9699853563216069,
+  "dev_rmse": 1.1828786030057437,
+  "complete_grid": true,
+  "open_edges": [],
+  "grid": {
+   "lr": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05
+   ],
+   "lam": [
+    null
+   ]
+  }
+ },
+ "PINN-d": {
+  "overrides": {
+   "lr": 0.02,
+   "warmup_lr": 0.004,
+   "final_lr": 0.0004
+  },
+  "tag": "lr0.02",
+  "dev_mape": 1.7296266701059402,
+  "dev_rmse": 2.4700378440150206,
+  "complete_grid": true,
+  "open_edges": [],
+  "grid": {
+   "lr": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+   ],
+   "lam": [
+    null
+   ]
+  }
+ }
+}

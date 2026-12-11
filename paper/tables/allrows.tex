@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\caption{SOH estimation on all finite feature records (MAPE, \%). CV averages cells; transfer averages training pairs on XJTU and held-out conditions on TJU. All inputs include the cycle index. The window total retains its reference difference. Networks: mean of three runs, using batch-specific learning rates for TJU CV and XJTU learning rates for TJU transfer. Lowest error in each column in bold.}
+\label{tab:allrows}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lrcccc}
+\toprule
+ & & \multicolumn{2}{c}{XJTU} & \multicolumn{2}{c}{TJU} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Estimator & Inputs & CV & Transfer & CV & Transfer \\
+\midrule
+PI-MTL & 17 & 1.28 & 3.65 & 0.69 & 2.98 \\
+PINN4SOH & 17 & 1.27 & 6.43 & 0.78 & 4.27 \\
+\midrule
+GBR, statistics and index & 17 & 1.03 & 2.36 & 0.69 & 2.51 \\
+GBR, no reference differences & 81 & 0.86 & 2.50 & \textbf{0.46} & 1.87 \\
+GBR, window total for curve & 35 & 0.86 & 2.15 & 0.61 & \textbf{1.55} \\
+SRIC-GBR & 161 & \textbf{0.80} & \textbf{2.14} & 0.52 & 1.63 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

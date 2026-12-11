@@ -1,0 +1,65 @@
+{
+ "method": "1. Within-cell ranking (battery-level CV, 12 folds): the paper's Spearman correlations are computed over all rows of a\n   setting, i.e. they include the differences between cells.  Here the correlation of a score with the absolute error\n   is computed within each test cell of a fold, averaged over the cell's three repetitions and then over the 55 cells,\n   for the trees' disagreement score (|SRIC-GBR - seed ensemble of SRIC-PINN (reduced)|, against the trees' error; as\n   paper/uq_trees.py) and for PI-MTL's DAGMM energy (mean over its seeds) and seed spread (against the error of its\n   seed ensemble; as ic_study/summarize_ic.py).  Also: the number of cells with a negative mean correlation.\n2. DAGMM mixture of PI-MTL (leakage-free runs: fixed split 10, CV 36, pairs 45, from the diagnostics stored with each\n   run (fixed split: results/raw/table3_lf; CV and pairs: ic_study/raw/iccv_lf, icpair_lf), src/mtlsoh/mtl.py\n   dagmm_diagnostics on the training rows): n_distinct = exp(H(mean gamma) - mean H(gamma_i)),\n   the effective number of components that the memberships tell apart (1 = every sample has the same memberships, the\n   mixture acts as one Gaussian), and n_eff = exp(H(phi)), the perplexity of the weights alone.",
+ "within_cells": {
+  "lf": {
+   "SRIC-GBR: disagreement": {
+    "mean": 0.2633874475066396,
+    "n_cells": 55,
+    "n_negative": 9
+   },
+   "PI-MTL: energy": {
+    "mean": 0.2324307722880895,
+    "n_cells": 55,
+    "n_negative": 7
+   },
+   "PI-MTL: seed spread": {
+    "mean": 0.18542066202751034,
+    "n_cells": 55,
+    "n_negative": 9
+   }
+  },
+  "pp": {
+   "SRIC-GBR: disagreement": {
+    "mean": 0.1400304198620663,
+    "n_cells": 55,
+    "n_negative": 15
+   },
+   "PI-MTL: energy": {
+    "mean": 0.1869919847766097,
+    "n_cells": 55,
+    "n_negative": 10
+   },
+   "PI-MTL: seed spread": {
+    "mean": 0.17370298634715517,
+    "n_cells": 55,
+    "n_negative": 13
+   }
+  }
+ },
+ "dagmm": {
+  "fixed split": {
+   "n_runs": 10,
+   "n_distinct_below_1_1": 10,
+   "n_distinct_median": 1.0239494396784456,
+   "n_distinct_max": 1.0586753615815845,
+   "n_eff_at_least_2": 1,
+   "n_eff_below_1_1": 6
+  },
+  "battery-level CV": {
+   "n_runs": 36,
+   "n_distinct_below_1_1": 36,
+   "n_distinct_median": 1.0291848480020342,
+   "n_distinct_max": 1.0983574288195557,
+   "n_eff_at_least_2": 8,
+   "n_eff_below_1_1": 12
+  },
+  "pairs": {
+   "n_runs": 45,
+   "n_distinct_below_1_1": 45,
+   "n_distinct_median": 1.024015728886826,
+   "n_distinct_max": 1.0636239063982795,
+   "n_eff_at_least_2": 6,
+   "n_eff_below_1_1": 33
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "description": "Lead time of the TJU charges to the window (Section 2.5 of the article): seconds from the first constant-current\nsample (I >= 0.9 I_max, V <= 4.199 V, as in the IC-curve extraction) to the first sample at >= 3.80 V (running\nmaximum of the voltage), for every PINN4SOH feature row with an IC curve (ext_study/ext_raw.py, same alignment and\ncharge stage; lead time as ic_study/transient.lead_times on XJTU).",
+ "rows": 57465,
+ "rows_with_curve": 57463,
+ "min_lead_s": 249.61002603609813,
+ "n_below_240s": 0,
+ "n_below_120s": 0,
+ "median_lead_s_per_condition": {
+  "Dataset_1_NCA_battery|CY25-025_1": 5120.250032529235,
+  "Dataset_1_NCA_battery|CY25-05_1": 2182.182243878604,
+  "Dataset_1_NCA_battery|CY25-1_1": 638.744066625397,
+  "Dataset_1_NCA_battery|CY35-05_1": 2144.9432784114033,
+  "Dataset_1_NCA_battery|CY45-05_1": 2129.7018094968516,
+  "Dataset_2_NCM_battery|CY25-05_1": 2392.4222851999803,
+  "Dataset_2_NCM_battery|CY35-05_1": 2065.6799700930715,
+  "Dataset_2_NCM_battery|CY45-05_1": 2341.865395803936,
+  "Dataset_3_NCM_NCA_battery|CY25-05_1": 2320.003042154014,
+  "Dataset_3_NCM_NCA_battery|CY25-05_2": 2260.0029634982347,
+  "Dataset_3_NCM_NCA_battery|CY25-05_4": 2330.0030552893877
+ },
+ "min_lead_s_per_condition": {
+  "Dataset_1_NCA_battery|CY25-025_1": 3392.276022189297,
+  "Dataset_1_NCA_battery|CY25-05_1": 1357.826161867939,
+  "Dataset_1_NCA_battery|CY25-1_1": 249.61002603609813,
+  "Dataset_1_NCA_battery|CY35-05_1": 1471.9228774579242,
+  "Dataset_1_NCA_battery|CY45-05_1": 600.0395350162871,
+  "Dataset_2_NCM_battery|CY25-05_1": 1575.8309393823147,
+  "Dataset_2_NCM_battery|CY35-05_1": 1665.462367258966,
+  "Dataset_2_NCM_battery|CY45-05_1": 300.01976755075157,
+  "Dataset_3_NCM_NCA_battery|CY25-05_1": 1200.2330589294434,
+  "Dataset_3_NCM_NCA_battery|CY25-05_2": 1220.001599760726,
+  "Dataset_3_NCM_NCA_battery|CY25-05_4": 570.0007474105805
+ }
+}

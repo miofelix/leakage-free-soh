@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{Test results on XJTU under the per-battery scaling of the PINN4SOH loader (used in our PI-MTL reproduction): MAPE (\%) and RMSE (SOH percentage points). Fixed split: all-dataset model; single-protocol: mean over the six protocol models; CV: battery-level cross-validation, mean over the 55 cells; cross-protocol: mean over the 15 pairs. Networks: mean of the single runs over the seeds (10 in the fixed split, 3 in the CV, 10 in the pairs), seed ensemble in parentheses. $\Delta$: paired difference to PI-MTL (negative: more accurate) per cell ($\pm$ bootstrap SE) or per pair ($\pm$ jackknife SE), cells or pairs won in parentheses. 25-NN: mean label of the 25 training rows nearest in $t$, from all training rows or, $^a$, from those of the test cell's protocol (in the pairs: of the training protocol with its charge current, or all training rows if none has it). Params: trainable parameters. Lowest value per column in bold. $^\dagger$Values published with PI-MTL (Tables 3, 1 and 2 of \cite{zhu2026pimtl}: all-dataset split, mean over the six single-protocol settings, mean over the 15 cross-protocol pairs; their implementation and training setup, not run by us).}
+\label{tab:main_pp}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lrccccccc}
+\toprule
+ & & \multicolumn{2}{c}{Fixed split} & Single-prot. & \multicolumn{2}{c}{Battery-level CV} & \multicolumn{2}{c}{Cross-protocol} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Model & Params & MAPE & RMSE & MAPE & MAPE & $\Delta$ vs PI-MTL & MAPE & $\Delta$ vs PI-MTL \\
+\midrule
+25-NN on $t$ alone & none & 0.93 & 1.18 & 0.73 & 1.18 & $+0.23\pm0.03$ (10) & \textbf{1.16} & $-0.18\pm0.21$ (14) \\
+25-NN on $t$, per protocol$^a$ & none & 0.68 & 0.88 & 0.73 & 0.93 & $-0.03\pm0.03$ (32) & 1.20 & $-0.14\pm0.18$ (11) \\
+\midrule
+MLP & 2.1k & 0.92 (0.84) & 1.16 & 0.88 (0.83) & 1.05 (0.97) & $+0.09\pm0.02$ (8) & 1.57 (1.49) & $+0.23\pm0.06$ (0) \\
+CNN & 2.3k & 0.92 (0.79) & 1.18 & 1.00 (0.81) & 1.05 (0.95) & $+0.10\pm0.02$ (10) & 1.63 (1.41) & $+0.29\pm0.06$ (0) \\
+LSTM & 14.0k & 0.84 (0.73) & 1.10 & 0.78 (0.75) & 0.96 (0.89) & $+0.00\pm0.02$ (29) & 1.47 (1.39) & $+0.13\pm0.04$ (2) \\
+Transformer & 18.3k & 0.86 (0.77) & 1.12 & 0.79 (0.75) & 0.94 (0.88) & $-0.01\pm0.02$ (28) & 1.47 (1.38) & $+0.13\pm0.09$ (1) \\
+PINN4SOH & 13.7k & 0.93 (0.87) & 1.14 & 0.82 (0.76) & 1.02 (0.97) & $+0.07\pm0.02$ (12) & 1.26 (1.20) & $-0.08\pm0.10$ (9) \\
+PI-MTL & 38.6k & 0.83 (0.80) & 1.06 & 0.77 (0.75) & 0.95 (0.91) & reference & 1.34 (1.29) & reference \\
+\midrule
+GBR (16 statistics + $t$) & 500 trees & 0.76 & 1.01 & 0.74 & 0.85 & $-0.10\pm0.02$ (43) & 1.38 & $+0.04\pm0.06$ (5) \\
+\midrule
+SRIC-GBR (proposed) & 500 trees & \textbf{0.66} & \textbf{0.83} & \textbf{0.64} & \textbf{0.75} & $-0.21\pm0.03$ (45) & 1.33 & $-0.01\pm0.19$ (7) \\
+\midrule
+PI-MTL as reported in \cite{zhu2026pimtl}$^\dagger$ & -- & 1.09 & 1.17 & 0.87 & -- & -- & 2.76 & -- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

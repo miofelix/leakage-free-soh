@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\caption{Sensitivity of SRIC-GBR to its untuned settings (leakage-free evaluation, MAPE in \%): one change from the proposed settings per row, except the two schedule rows, which change the number of iterations and the learning rate together (constant product); refitted on every setting after the test results were known, not used for selection. Battery-level CV: mean over the 55 cells. PI-MTL for reference.}
+\label{tab:sensitivity}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccc}
+\toprule
+Settings & Fixed split & Battery-level CV & Cross-protocol \\
+\midrule
+Proposed (500 iterations, learning rate 0.05) & 0.65 & 0.74 & 2.09 \\
+250 iterations, learning rate 0.1 & 0.65 & 0.75 & 2.07 \\
+1000 iterations, learning rate 0.025 & 0.64 & 0.74 & 2.08 \\
+15 leaves per tree & 0.66 & 0.76 & 2.05 \\
+63 leaves per tree & 0.65 & 0.74 & 2.14 \\
+100 rows per leaf & 0.63 & 0.73 & 2.07 \\
+L2 regularisation 1.0 & 0.65 & 0.74 & 2.09 \\
+Absolute-error loss & 0.67 & 0.75 & 1.89 \\
+\midrule
+PI-MTL & 1.07 & 1.20 & 3.49 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

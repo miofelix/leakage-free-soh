@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{The SOH label: discharge capacity divided by the nominal capacity, measured in every cycle or interpolated between periodic full-discharge capacity tests, and the discharge rate at which it is measured. Charge: the nominal CC current of the protocol (RW battery 1 is charged at 2\,A in its first ten recorded cycles; Section~\ref{si:rw1}).}
+\label{tab:labels}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lrlll}
+\toprule
+Cells & $n$ & Charge (CC phase, nominal) & SOH label & Discharge of the label \\
+\midrule
+XJTU 2C & 8 & 4\,A & measured, every cycle & 1C \\
+XJTU 3C & 15 & 6\,A & measured, every cycle & 1C \\
+XJTU R2.5 & 8 & 4\,A & measured, every cycle & 0.5, 1, 2, 3 or 5C (scheduled) \\
+XJTU R3 & 8 & 4\,A & interpolated between capacity tests & 1C (capacity tests) \\
+XJTU RW & 8 & 6\,A & interpolated between capacity tests & 1C (capacity tests) \\
+XJTU Satellite & 8 & 4\,A & interpolated between capacity tests & 0.5C (capacity tests) \\
+TJU NCA & 66 & 0.25, 0.5 or 1C; 25--45\,$^\circ$C & measured, every cycle & 1C \\
+TJU NCM & 55 & 0.5C; 25--45\,$^\circ$C & measured, every cycle & 1C \\
+TJU NCM+NCA & 9 & 0.5C; 25\,$^\circ$C & measured, every cycle & 1, 2 or 4C \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

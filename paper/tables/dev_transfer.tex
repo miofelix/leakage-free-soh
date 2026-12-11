@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{Second round of the selection on the dev cells (leakage-free evaluation): in-distribution dev score (ID, mean over the seven dev settings), mean MAPE over the 15 protocol pairs evaluated on the dev cells (TR) and $S=(\mathrm{ID}+\mathrm{TR})/2$, in \%; networks: 3-seed ensembles; causal reference of the dev cells, as for the main test comparisons. The final estimator is the candidate with the lowest $S$; lowest value per column in bold. The scores as run: Table~\ref{tab:dev_transfer_asrun}.}
+\label{tab:dev_transfer}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccc}
+\toprule
+Candidate & ID & TR & $S$ \\
+\midrule
+SRIC-Net, seed ensemble & 0.99 & 6.46 & 3.73 \\
+SRIC-Net, seed ensemble, clipped inputs & 0.94 & 3.66 & 2.30 \\
+SRIC-Net, + GBR, average & 0.89 & 3.80 & 2.34 \\
+SRIC-Net, clipped inputs + GBR, average & 0.87 & 2.53 & 1.70 \\
+SRIC-PINN, seed ensemble & 0.88 & 7.24 & 4.06 \\
+SRIC-PINN, seed ensemble, clipped inputs & \textbf{0.83} & 4.06 & 2.45 \\
+SRIC-PINN, + GBR, average & 0.84 & 4.19 & 2.52 \\
+SRIC-PINN, clipped inputs + GBR, average & \textbf{0.83} & 2.71 & 1.77 \\
+SRIC-Net (reduced), seed ensemble & 0.99 & 6.55 & 3.77 \\
+SRIC-Net (reduced), seed ensemble, clipped inputs & 0.96 & 4.20 & 2.58 \\
+SRIC-Net (reduced), + GBR, average & 0.85 & 3.89 & 2.37 \\
+SRIC-Net (reduced), clipped inputs + GBR, average & 0.84 & 2.81 & 1.83 \\
+SRIC-PINN (reduced), seed ensemble & 0.93 & 5.21 & 3.07 \\
+SRIC-PINN (reduced), seed ensemble, clipped inputs & 0.90 & 3.39 & 2.14 \\
+SRIC-PINN (reduced), + GBR, average & 0.84 & 3.32 & 2.08 \\
+SRIC-PINN (reduced), clipped inputs + GBR, average & 0.84 & 2.57 & 1.71 \\
+SRIC-GBR & 0.94 & \textbf{2.31} & \textbf{1.63} \\
+SRIC-GBR (reduced) & 0.89 & 2.54 & 1.71 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

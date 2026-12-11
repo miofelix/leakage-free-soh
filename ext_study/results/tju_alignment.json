@@ -1,0 +1,53 @@
+{
+ "Dataset_1_NCA_battery": {
+  "cells": 66,
+  "rows": 21897,
+  "rows_one_match": 21897,
+  "rows_several_matches": 0,
+  "cc_time_abs_diff_s": {
+   "median": 17.44001042842865,
+   "p90": 33.160813353862615,
+   "p99": 44.80498586682605
+  },
+  "cc_time_rel_diff": {
+   "median": 0.011608033836449283,
+   "p90": 0.025307636546650518,
+   "p99": 0.030549367297102097
+  },
+  "cc_time_within_1s": 0.36411380554413847
+ },
+ "Dataset_2_NCM_battery": {
+  "cells": 55,
+  "rows": 27189,
+  "rows_one_match": 27189,
+  "rows_several_matches": 0,
+  "cc_time_abs_diff_s": {
+   "median": 11.177999147912487,
+   "p90": 30.000003575813025,
+   "p99": 35.2145407940168
+  },
+  "cc_time_rel_diff": {
+   "median": 0.009554917413115819,
+   "p90": 0.02494037661525361,
+   "p99": 0.02921065561821187
+  },
+  "cc_time_within_1s": 0.41709577754891863
+ },
+ "Dataset_3_NCM_NCA_battery": {
+  "cells": 9,
+  "rows": 8379,
+  "rows_one_match": 8379,
+  "rows_several_matches": 0,
+  "cc_time_abs_diff_s": {
+   "median": 9.958013029769063,
+   "p90": 12.976009567826804,
+   "p99": 15.285763397277327
+  },
+  "cc_time_rel_diff": {
+   "median": 0.007874015748351787,
+   "p90": 0.011230461844236596,
+   "p99": 0.013238366914149004
+  },
+  "cc_time_within_1s": 0.2515813342881012
+ }
+}

@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{Where cross-protocol transfer fails (leakage-free evaluation, filtered rows, 15 pairs; MAPE in \%): test rows of cells charged at a current present (seen) or absent (unseen) in the two training protocols (4\,A: 2C, R2.5, R3, Satellite; 6\,A: 3C, RW), and rows whose cycle index is within or beyond the largest of the training cells; mean over the pairs with such rows (14, 7, 15 and 10). All: the cross-protocol MAPE of Table~\ref{tab:main_lf}. 25-NN: as in Table~\ref{tab:main_lf} ($^a$from the training protocol with the test cell's charge current, or all training rows if none has it). Networks: single runs, seed ensemble in parentheses; + GBR: average of the seed ensemble and the trees. Lowest value per column in bold.}
+\label{tab:transfer}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccc}
+\toprule
+ & & \multicolumn{2}{c}{Charge current} & \multicolumn{2}{c}{Cycle index} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Model & All & seen & unseen & within & beyond \\
+\midrule
+25-NN on $t$ alone & 3.85 & 3.50 & 4.56 & 3.47 & 7.55 \\
+25-NN on $t$, per protocol$^a$ & 3.59 & 3.22 & 4.56 & 3.17 & 7.55 \\
+\midrule
+MLP & 3.62 (3.26) & 2.20 (2.17) & 9.66 (8.50) & 3.09 (2.75) & 6.10 (5.66) \\
+CNN & 3.92 (3.55) & 1.99 (1.85) & 12.49 (11.16) & 3.78 (3.49) & 5.20 (4.43) \\
+LSTM & 2.84 (2.72) & 2.38 (2.31) & 4.10 (3.80) & 2.22 (2.13) & 6.20 (6.01) \\
+Transformer & 2.75 (2.59) & 2.34 (2.28) & 4.00 (3.37) & 2.24 (2.08) & 5.91 (5.66) \\
+PINN4SOH & 6.27 (6.05) & 2.91 (2.87) & 17.51 (16.27) & 5.42 (5.21) & 11.47 (11.32) \\
+PI-MTL & 3.49 (2.95) & 2.60 (2.55) & 5.73 (3.79) & 2.56 (1.99) & 8.35 (7.85) \\
+GBR (16 statistics + $t$) & 2.29 & 1.84 & 3.68 & 2.08 & 3.82 \\
+SRIC-PINN (reduced) & 7.50 (7.43) & 3.44 (3.38) & 20.96 (20.86) & 6.07 (6.01) & 14.33 (14.20) \\
+\quad clipped inputs & 5.22 (5.17) & 2.62 (2.57) & 13.94 (13.88) & 4.86 (4.80) & 8.72 (8.62) \\
+\quad + GBR & 4.29 & 2.48 & 9.59 & 3.56 & 8.30 \\
+\quad clipped inputs + GBR & 3.22 & 2.08 & 6.40 & 3.01 & 5.57 \\
+SRIC-GBR (proposed) & \textbf{2.09} & \textbf{1.76} & \textbf{2.91} & \textbf{1.93} & \textbf{3.29} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

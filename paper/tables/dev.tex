@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{First round of the selection: development-split score (mean over the seven in-distribution dev settings of the three-seed mean dev MAPE, \%; trees: one fit) of the candidates and of the reproduced models, and the two further forms of the best network (3-seed ensembles). As run: with the dev cells' reference taken from the rows kept by the whole-life 3$\sigma$ filter; causal reference: recomputed with the reference used for the main test comparisons (Section~\ref{sec:sric}); the reproduced models use no reference. Test cells are not used in computing the listed scores. Lowest value per column in bold.}
+\label{tab:dev}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccc}
+\toprule
+ & \multicolumn{2}{c}{Training-cell scaling} & PINN4SOH scaling \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-4}
+Model & as run & causal reference & as run \\
+\midrule
+MLP & 1.32 & 1.32 & 0.93 \\
+CNN & 1.63 & 1.63 & 1.12 \\
+LSTM & 1.05 & 1.05 & 0.92 \\
+Transformer & 1.26 & 1.26 & 0.90 \\
+PINN4SOH & 1.21 & 1.21 & 0.90 \\
+PI-MTL & 1.15 & 1.15 & 0.87 \\
+\midrule
+SRIC-Net & 1.06 & 1.06 & 1.10 \\
+SRIC-PINN & 0.98 & 0.96 & 0.97 \\
+SRIC-Net (reduced) & 1.01 & 1.03 & 0.97 \\
+SRIC-PINN (reduced) & 0.95 & 0.99 & 0.94 \\
+SRIC-GBR & 0.93 & 0.94 & 0.97 \\
+SRIC-GBR (reduced) & 0.88 & 0.89 & 0.94 \\
+\midrule
+SRIC-PINN (reduced), seed ensemble & 0.89 & 0.93 & 0.88 \\
+SRIC-PINN (reduced), + GBR, average & \textbf{0.81} & \textbf{0.84} & \textbf{0.86} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}
